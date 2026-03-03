@@ -1,0 +1,1449 @@
+------------------------------------------------
+0. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/metrics
+PACKAGE FILEPATH: 
+PACKAGE FUNCTIONS:
+0) init
+PACKAGE METHODS:
+------------------------------------------------
+1. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/log
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/log
+PACKAGE FUNCTIONS:
+0) GetLogger
+1) getLoggerConfig
+2) GetAuditLogger
+PACKAGE METHODS:
+------------------------------------------------
+2. PACKAGE NAME: main
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac
+PACKAGE FUNCTIONS:
+0) main
+PACKAGE METHODS:
+0) gowrap1
+main
+------------------------------------------------
+3. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/dac
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/dac
+PACKAGE FUNCTIONS:
+0) New
+1) healthcheckService
+PACKAGE METHODS:
+0) CheckGroupExistence
+(*Service)
+1) GetUserGroups
+(*Service)
+2) GetGroupMembers
+(*Service)
+------------------------------------------------
+4. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/roles
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/roles
+PACKAGE FUNCTIONS:
+0) ReadRolesFromFile
+1) WriteRolesToFile
+2) ConvertRoleToString
+3) ParseRole
+PACKAGE METHODS:
+0) deferwrap1
+ReadRolesFromFile
+1) deferwrap1
+WriteRolesToFile
+------------------------------------------------
+5. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/roles
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/roles
+PACKAGE FUNCTIONS:
+0) findRolesByGroups
+1) findRolesByUserAndGroups
+PACKAGE METHODS:
+0) List
+Server
+1) func1
+Server.List
+2) Get
+Server
+3) Create
+Server
+4) func1
+Server.Create.WithFullRoleInfo
+5) Update
+Server
+6) func1
+Server.Update.WithFullRoleInfo
+7) Delete
+Server
+8) UserRoles
+Server
+9) func1
+Server.UserRoles
+10) UserRolesFast
+Server
+11) func1
+Server.UserRolesFast
+12) sendStreamRoles
+Server
+13) Create
+(*Server)
+14) Delete
+(*Server)
+15) Get
+(*Server)
+16) List
+(*Server)
+17) Update
+(*Server)
+18) UserRoles
+(*Server)
+19) UserRolesFast
+(*Server)
+------------------------------------------------
+6. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/utils
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/utils
+PACKAGE FUNCTIONS:
+0) CheckFilesStat
+PACKAGE METHODS:
+------------------------------------------------
+7. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/gen/proto/cyp/cyp_rbac/v2
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/gen/proto/cyp/cyp_rbac/v2
+PACKAGE FUNCTIONS:
+0) init
+1) file_cyp_cyp_rbac_v2_app_config_proto_rawDescGZIP
+2) file_cyp_cyp_rbac_v2_app_config_proto_init
+3) file_cyp_cyp_rbac_v2_matrix_proto_rawDescGZIP
+4) file_cyp_cyp_rbac_v2_matrix_proto_init
+5) _MatrixService_List_Handler
+6) _MatrixService_Get_Handler
+7) _MatrixService_Create_Handler
+8) _MatrixService_Update_Handler
+9) _MatrixService_Delete_Handler
+10) _MatrixService_Access_Handler
+11) file_cyp_cyp_rbac_v2_objects_proto_rawDescGZIP
+12) file_cyp_cyp_rbac_v2_objects_proto_init
+13) _ObjectsService_List_Handler
+14) _ObjectsService_Get_Handler
+15) file_cyp_cyp_rbac_v2_operations_proto_rawDescGZIP
+16) file_cyp_cyp_rbac_v2_operations_proto_init
+17) _OperationsService_List_Handler
+18) _OperationsService_Get_Handler
+19) file_cyp_cyp_rbac_v2_permissions_proto_rawDescGZIP
+20) file_cyp_cyp_rbac_v2_permissions_proto_init
+21) _PermissionService_OperationsForObject_Handler
+22) _PermissionService_OperationsForRoles_Handler
+23) file_cyp_cyp_rbac_v2_roles_proto_rawDescGZIP
+24) file_cyp_cyp_rbac_v2_roles_proto_init
+25) _RolesService_List_Handler
+26) _RolesService_Get_Handler
+27) _RolesService_Create_Handler
+28) _RolesService_Update_Handler
+29) _RolesService_Delete_Handler
+30) _RolesService_UserRoles_Handler
+31) _RolesService_UserRolesFast_Handler
+PACKAGE METHODS:
+0) Reset
+(*ApplicationConfiguration)
+1) String
+(*ApplicationConfiguration)
+2) ProtoMessage
+(*ApplicationConfiguration)
+3) ProtoReflect
+(*ApplicationConfiguration)
+4) Descriptor
+(*ApplicationConfiguration)
+5) GetLogger
+(*ApplicationConfiguration)
+6) GetWallet
+(*ApplicationConfiguration)
+7) GetContract
+(*ApplicationConfiguration)
+8) GetDac
+(*ApplicationConfiguration)
+9) GetPath
+(*ApplicationConfiguration)
+10) GetReadOnlyMatrix
+(*ApplicationConfiguration)
+11) GetValidationEnabled
+(*ApplicationConfiguration)
+12) GetGrpc
+(*ApplicationConfiguration)
+13) GetPprof
+(*ApplicationConfiguration)
+14) GetPrometheus
+(*ApplicationConfiguration)
+15) GetAudit
+(*ApplicationConfiguration)
+16) GetSdnotify
+(*ApplicationConfiguration)
+17) Reset
+(*LoggerConfig)
+18) String
+(*LoggerConfig)
+19) ProtoMessage
+(*LoggerConfig)
+20) ProtoReflect
+(*LoggerConfig)
+21) Descriptor
+(*LoggerConfig)
+22) GetLevel
+(*LoggerConfig)
+23) GetStdout
+(*LoggerConfig)
+24) GetSyslog
+(*LoggerConfig)
+25) GetJournal
+(*LoggerConfig)
+26) GetNoLogTags
+(*LoggerConfig)
+27) GetDestination
+(*LoggerConfig)
+28) Reset
+(*PprofConfig)
+29) String
+(*PprofConfig)
+30) ProtoMessage
+(*PprofConfig)
+31) ProtoReflect
+(*PprofConfig)
+32) Descriptor
+(*PprofConfig)
+33) GetEnabled
+(*PprofConfig)
+34) GetAddress
+(*PprofConfig)
+35) GetShutdownTimeout
+(*PprofConfig)
+36) Reset
+(*PromConfig)
+37) String
+(*PromConfig)
+38) ProtoMessage
+(*PromConfig)
+39) ProtoReflect
+(*PromConfig)
+40) Descriptor
+(*PromConfig)
+41) GetEnabled
+(*PromConfig)
+42) GetAddress
+(*PromConfig)
+43) GetShutdownTimeout
+(*PromConfig)
+44) Reset
+(*ReadOnlyMatrix)
+45) String
+(*ReadOnlyMatrix)
+46) ProtoMessage
+(*ReadOnlyMatrix)
+47) ProtoReflect
+(*ReadOnlyMatrix)
+48) Descriptor
+(*ReadOnlyMatrix)
+49) GetObject
+(*ReadOnlyMatrix)
+50) GetRole
+(*ReadOnlyMatrix)
+51) Reset
+(*Path)
+52) String
+(*Path)
+53) ProtoMessage
+(*Path)
+54) ProtoReflect
+(*Path)
+55) Descriptor
+(*Path)
+56) GetRoles
+(*Path)
+57) GetMatrix
+(*Path)
+58) GetObjects
+(*Path)
+59) GetOperations
+(*Path)
+60) Reset
+(*Dac)
+61) String
+(*Dac)
+62) ProtoMessage
+(*Dac)
+63) ProtoReflect
+(*Dac)
+64) Descriptor
+(*Dac)
+65) GetAddress
+(*Dac)
+66) GetConnectTimeout
+(*Dac)
+67) GetTls
+(*Dac)
+68) Reset
+(*Contract)
+69) String
+(*Contract)
+70) ProtoMessage
+(*Contract)
+71) ProtoReflect
+(*Contract)
+72) Descriptor
+(*Contract)
+73) GetEnabled
+(*Contract)
+74) GetRpcEndpoint
+(*Contract)
+75) GetRbac
+(*Contract)
+76) GetProxy
+(*Contract)
+77) Reset
+(*Wallet)
+78) String
+(*Wallet)
+79) ProtoMessage
+(*Wallet)
+80) ProtoReflect
+(*Wallet)
+81) Descriptor
+(*Wallet)
+82) GetPath
+(*Wallet)
+83) GetPassphrase
+(*Wallet)
+84) GetAddress
+(*Wallet)
+85) Reset
+(*AuditLoggerConfig)
+86) String
+(*AuditLoggerConfig)
+87) ProtoMessage
+(*AuditLoggerConfig)
+88) ProtoReflect
+(*AuditLoggerConfig)
+89) Descriptor
+(*AuditLoggerConfig)
+90) GetEnabled
+(*AuditLoggerConfig)
+91) GetSyslog
+(*AuditLoggerConfig)
+92) Reset
+(*AuditLoggerConfig_SyslogConfig)
+93) String
+(*AuditLoggerConfig_SyslogConfig)
+94) ProtoMessage
+(*AuditLoggerConfig_SyslogConfig)
+95) ProtoReflect
+(*AuditLoggerConfig_SyslogConfig)
+96) Descriptor
+(*AuditLoggerConfig_SyslogConfig)
+97) GetAppName
+(*AuditLoggerConfig_SyslogConfig)
+98) GetFacility
+(*AuditLoggerConfig_SyslogConfig)
+99) 0
+init
+100) Reset
+(*Record)
+101) String
+(*Record)
+102) ProtoMessage
+(*Record)
+103) ProtoReflect
+(*Record)
+104) Descriptor
+(*Record)
+105) GetObjectId
+(*Record)
+106) GetRoleId
+(*Record)
+107) GetBitmask
+(*Record)
+108) Reset
+(*MatrixServiceListRequest)
+109) String
+(*MatrixServiceListRequest)
+110) ProtoMessage
+(*MatrixServiceListRequest)
+111) ProtoReflect
+(*MatrixServiceListRequest)
+112) Descriptor
+(*MatrixServiceListRequest)
+113) Reset
+(*MatrixServiceListResponse)
+114) String
+(*MatrixServiceListResponse)
+115) ProtoMessage
+(*MatrixServiceListResponse)
+116) ProtoReflect
+(*MatrixServiceListResponse)
+117) Descriptor
+(*MatrixServiceListResponse)
+118) GetRecords
+(*MatrixServiceListResponse)
+119) Reset
+(*MatrixServiceGetRequest)
+120) String
+(*MatrixServiceGetRequest)
+121) ProtoMessage
+(*MatrixServiceGetRequest)
+122) ProtoReflect
+(*MatrixServiceGetRequest)
+123) Descriptor
+(*MatrixServiceGetRequest)
+124) GetObjectId
+(*MatrixServiceGetRequest)
+125) GetRoleId
+(*MatrixServiceGetRequest)
+126) Reset
+(*MatrixServiceGetResponse)
+127) String
+(*MatrixServiceGetResponse)
+128) ProtoMessage
+(*MatrixServiceGetResponse)
+129) ProtoReflect
+(*MatrixServiceGetResponse)
+130) Descriptor
+(*MatrixServiceGetResponse)
+131) GetBitmask
+(*MatrixServiceGetResponse)
+132) Reset
+(*MatrixServiceCreateRequest)
+133) String
+(*MatrixServiceCreateRequest)
+134) ProtoMessage
+(*MatrixServiceCreateRequest)
+135) ProtoReflect
+(*MatrixServiceCreateRequest)
+136) Descriptor
+(*MatrixServiceCreateRequest)
+137) GetRecord
+(*MatrixServiceCreateRequest)
+138) Reset
+(*MatrixServiceCreateResponse)
+139) String
+(*MatrixServiceCreateResponse)
+140) ProtoMessage
+(*MatrixServiceCreateResponse)
+141) ProtoReflect
+(*MatrixServiceCreateResponse)
+142) Descriptor
+(*MatrixServiceCreateResponse)
+143) Reset
+(*MatrixServiceUpdateRequest)
+144) String
+(*MatrixServiceUpdateRequest)
+145) ProtoMessage
+(*MatrixServiceUpdateRequest)
+146) ProtoReflect
+(*MatrixServiceUpdateRequest)
+147) Descriptor
+(*MatrixServiceUpdateRequest)
+148) GetRecord
+(*MatrixServiceUpdateRequest)
+149) Reset
+(*MatrixServiceUpdateResponse)
+150) String
+(*MatrixServiceUpdateResponse)
+151) ProtoMessage
+(*MatrixServiceUpdateResponse)
+152) ProtoReflect
+(*MatrixServiceUpdateResponse)
+153) Descriptor
+(*MatrixServiceUpdateResponse)
+154) Reset
+(*MatrixServiceDeleteRequest)
+155) String
+(*MatrixServiceDeleteRequest)
+156) ProtoMessage
+(*MatrixServiceDeleteRequest)
+157) ProtoReflect
+(*MatrixServiceDeleteRequest)
+158) Descriptor
+(*MatrixServiceDeleteRequest)
+159) GetObjectId
+(*MatrixServiceDeleteRequest)
+160) GetRoleId
+(*MatrixServiceDeleteRequest)
+161) Reset
+(*MatrixServiceDeleteResponse)
+162) String
+(*MatrixServiceDeleteResponse)
+163) ProtoMessage
+(*MatrixServiceDeleteResponse)
+164) ProtoReflect
+(*MatrixServiceDeleteResponse)
+165) Descriptor
+(*MatrixServiceDeleteResponse)
+166) Reset
+(*MatrixServiceAccessRequest)
+167) String
+(*MatrixServiceAccessRequest)
+168) ProtoMessage
+(*MatrixServiceAccessRequest)
+169) ProtoReflect
+(*MatrixServiceAccessRequest)
+170) Descriptor
+(*MatrixServiceAccessRequest)
+171) GetObjectId
+(*MatrixServiceAccessRequest)
+172) GetSubjectInfo
+(*MatrixServiceAccessRequest)
+173) GetUser
+(*MatrixServiceAccessRequest)
+174) GetGroup
+(*MatrixServiceAccessRequest)
+175) GetRoleId
+(*MatrixServiceAccessRequest)
+176) GetBitmask
+(*MatrixServiceAccessRequest)
+177) Reset
+(*MatrixServiceAccessResponse)
+178) String
+(*MatrixServiceAccessResponse)
+179) ProtoMessage
+(*MatrixServiceAccessResponse)
+180) ProtoReflect
+(*MatrixServiceAccessResponse)
+181) Descriptor
+(*MatrixServiceAccessResponse)
+182) GetAccess
+(*MatrixServiceAccessResponse)
+183) 1
+init
+184) func1
+_MatrixService_Get_Handler
+185) func1
+_MatrixService_Create_Handler
+186) func1
+_MatrixService_Update_Handler
+187) func1
+_MatrixService_Delete_Handler
+188) func1
+_MatrixService_Access_Handler
+189) Reset
+(*Object)
+190) String
+(*Object)
+191) ProtoMessage
+(*Object)
+192) ProtoReflect
+(*Object)
+193) Descriptor
+(*Object)
+194) GetId
+(*Object)
+195) GetName
+(*Object)
+196) GetOperationVectorId
+(*Object)
+197) GetDescription
+(*Object)
+198) GetData
+(*Object)
+199) Reset
+(*ObjectsServiceListRequest)
+200) String
+(*ObjectsServiceListRequest)
+201) ProtoMessage
+(*ObjectsServiceListRequest)
+202) ProtoReflect
+(*ObjectsServiceListRequest)
+203) Descriptor
+(*ObjectsServiceListRequest)
+204) Reset
+(*ObjectsServiceListResponse)
+205) String
+(*ObjectsServiceListResponse)
+206) ProtoMessage
+(*ObjectsServiceListResponse)
+207) ProtoReflect
+(*ObjectsServiceListResponse)
+208) Descriptor
+(*ObjectsServiceListResponse)
+209) GetObjects
+(*ObjectsServiceListResponse)
+210) Reset
+(*ObjectsServiceGetRequest)
+211) String
+(*ObjectsServiceGetRequest)
+212) ProtoMessage
+(*ObjectsServiceGetRequest)
+213) ProtoReflect
+(*ObjectsServiceGetRequest)
+214) Descriptor
+(*ObjectsServiceGetRequest)
+215) GetId
+(*ObjectsServiceGetRequest)
+216) Reset
+(*ObjectsServiceGetResponse)
+217) String
+(*ObjectsServiceGetResponse)
+218) ProtoMessage
+(*ObjectsServiceGetResponse)
+219) ProtoReflect
+(*ObjectsServiceGetResponse)
+220) Descriptor
+(*ObjectsServiceGetResponse)
+221) GetObject
+(*ObjectsServiceGetResponse)
+222) 2
+init
+223) func1
+_ObjectsService_Get_Handler
+224) Reset
+(*OperationVector)
+225) String
+(*OperationVector)
+226) ProtoMessage
+(*OperationVector)
+227) ProtoReflect
+(*OperationVector)
+228) Descriptor
+(*OperationVector)
+229) GetId
+(*OperationVector)
+230) GetName
+(*OperationVector)
+231) GetOperations
+(*OperationVector)
+232) GetDescription
+(*OperationVector)
+233) Reset
+(*OperationsServiceListRequest)
+234) String
+(*OperationsServiceListRequest)
+235) ProtoMessage
+(*OperationsServiceListRequest)
+236) ProtoReflect
+(*OperationsServiceListRequest)
+237) Descriptor
+(*OperationsServiceListRequest)
+238) Reset
+(*OperationsServiceListResponse)
+239) String
+(*OperationsServiceListResponse)
+240) ProtoMessage
+(*OperationsServiceListResponse)
+241) ProtoReflect
+(*OperationsServiceListResponse)
+242) Descriptor
+(*OperationsServiceListResponse)
+243) GetVectors
+(*OperationsServiceListResponse)
+244) Reset
+(*OperationsServiceGetRequest)
+245) String
+(*OperationsServiceGetRequest)
+246) ProtoMessage
+(*OperationsServiceGetRequest)
+247) ProtoReflect
+(*OperationsServiceGetRequest)
+248) Descriptor
+(*OperationsServiceGetRequest)
+249) GetId
+(*OperationsServiceGetRequest)
+250) Reset
+(*OperationsServiceGetResponse)
+251) String
+(*OperationsServiceGetResponse)
+252) ProtoMessage
+(*OperationsServiceGetResponse)
+253) ProtoReflect
+(*OperationsServiceGetResponse)
+254) Descriptor
+(*OperationsServiceGetResponse)
+255) GetVector
+(*OperationsServiceGetResponse)
+256) 3
+init
+257) func1
+_OperationsService_Get_Handler
+258) Reset
+(*PermissionServiceOperationsForObjectRequest)
+259) String
+(*PermissionServiceOperationsForObjectRequest)
+260) ProtoMessage
+(*PermissionServiceOperationsForObjectRequest)
+261) ProtoReflect
+(*PermissionServiceOperationsForObjectRequest)
+262) Descriptor
+(*PermissionServiceOperationsForObjectRequest)
+263) GetRoleIds
+(*PermissionServiceOperationsForObjectRequest)
+264) GetObjectId
+(*PermissionServiceOperationsForObjectRequest)
+265) Reset
+(*PermissionServiceOperationsForObjectResponse)
+266) String
+(*PermissionServiceOperationsForObjectResponse)
+267) ProtoMessage
+(*PermissionServiceOperationsForObjectResponse)
+268) ProtoReflect
+(*PermissionServiceOperationsForObjectResponse)
+269) Descriptor
+(*PermissionServiceOperationsForObjectResponse)
+270) GetOperations
+(*PermissionServiceOperationsForObjectResponse)
+271) Reset
+(*PermissionServiceOperationsForRolesRequest)
+272) String
+(*PermissionServiceOperationsForRolesRequest)
+273) ProtoMessage
+(*PermissionServiceOperationsForRolesRequest)
+274) ProtoReflect
+(*PermissionServiceOperationsForRolesRequest)
+275) Descriptor
+(*PermissionServiceOperationsForRolesRequest)
+276) GetRoleNames
+(*PermissionServiceOperationsForRolesRequest)
+277) Reset
+(*PermissionServiceOperationsForRolesResponse)
+278) String
+(*PermissionServiceOperationsForRolesResponse)
+279) ProtoMessage
+(*PermissionServiceOperationsForRolesResponse)
+280) ProtoReflect
+(*PermissionServiceOperationsForRolesResponse)
+281) Descriptor
+(*PermissionServiceOperationsForRolesResponse)
+282) GetOperationsObjects
+(*PermissionServiceOperationsForRolesResponse)
+283) Reset
+(*PermissionServiceOperationsForRolesResponse_OperationObjects)
+284) String
+(*PermissionServiceOperationsForRolesResponse_OperationObjects)
+285) ProtoMessage
+(*PermissionServiceOperationsForRolesResponse_OperationObjects)
+286) ProtoReflect
+(*PermissionServiceOperationsForRolesResponse_OperationObjects)
+287) Descriptor
+(*PermissionServiceOperationsForRolesResponse_OperationObjects)
+288) GetOperationName
+(*PermissionServiceOperationsForRolesResponse_OperationObjects)
+289) GetObjectNames
+(*PermissionServiceOperationsForRolesResponse_OperationObjects)
+290) 4
+init
+291) func1
+_PermissionService_OperationsForObject_Handler
+292) func1
+_PermissionService_OperationsForRoles_Handler
+293) Reset
+(*Role)
+294) String
+(*Role)
+295) ProtoMessage
+(*Role)
+296) ProtoReflect
+(*Role)
+297) Descriptor
+(*Role)
+298) GetId
+(*Role)
+299) GetName
+(*Role)
+300) GetDescription
+(*Role)
+301) GetUsers
+(*Role)
+302) GetGroups
+(*Role)
+303) Reset
+(*RolesServiceListRequest)
+304) String
+(*RolesServiceListRequest)
+305) ProtoMessage
+(*RolesServiceListRequest)
+306) ProtoReflect
+(*RolesServiceListRequest)
+307) Descriptor
+(*RolesServiceListRequest)
+308) Reset
+(*RolesServiceListResponse)
+309) String
+(*RolesServiceListResponse)
+310) ProtoMessage
+(*RolesServiceListResponse)
+311) ProtoReflect
+(*RolesServiceListResponse)
+312) Descriptor
+(*RolesServiceListResponse)
+313) GetRoles
+(*RolesServiceListResponse)
+314) Reset
+(*RolesServiceGetRequest)
+315) String
+(*RolesServiceGetRequest)
+316) ProtoMessage
+(*RolesServiceGetRequest)
+317) ProtoReflect
+(*RolesServiceGetRequest)
+318) Descriptor
+(*RolesServiceGetRequest)
+319) GetId
+(*RolesServiceGetRequest)
+320) Reset
+(*RolesServiceGetResponse)
+321) String
+(*RolesServiceGetResponse)
+322) ProtoMessage
+(*RolesServiceGetResponse)
+323) ProtoReflect
+(*RolesServiceGetResponse)
+324) Descriptor
+(*RolesServiceGetResponse)
+325) GetRole
+(*RolesServiceGetResponse)
+326) Reset
+(*RolesServiceCreateRequest)
+327) String
+(*RolesServiceCreateRequest)
+328) ProtoMessage
+(*RolesServiceCreateRequest)
+329) ProtoReflect
+(*RolesServiceCreateRequest)
+330) Descriptor
+(*RolesServiceCreateRequest)
+331) GetRole
+(*RolesServiceCreateRequest)
+332) Reset
+(*RolesServiceCreateResponse)
+333) String
+(*RolesServiceCreateResponse)
+334) ProtoMessage
+(*RolesServiceCreateResponse)
+335) ProtoReflect
+(*RolesServiceCreateResponse)
+336) Descriptor
+(*RolesServiceCreateResponse)
+337) GetId
+(*RolesServiceCreateResponse)
+338) Reset
+(*RolesServiceUpdateRequest)
+339) String
+(*RolesServiceUpdateRequest)
+340) ProtoMessage
+(*RolesServiceUpdateRequest)
+341) ProtoReflect
+(*RolesServiceUpdateRequest)
+342) Descriptor
+(*RolesServiceUpdateRequest)
+343) GetRole
+(*RolesServiceUpdateRequest)
+344) Reset
+(*RolesServiceUpdateResponse)
+345) String
+(*RolesServiceUpdateResponse)
+346) ProtoMessage
+(*RolesServiceUpdateResponse)
+347) ProtoReflect
+(*RolesServiceUpdateResponse)
+348) Descriptor
+(*RolesServiceUpdateResponse)
+349) Reset
+(*RolesServiceDeleteRequest)
+350) String
+(*RolesServiceDeleteRequest)
+351) ProtoMessage
+(*RolesServiceDeleteRequest)
+352) ProtoReflect
+(*RolesServiceDeleteRequest)
+353) Descriptor
+(*RolesServiceDeleteRequest)
+354) GetId
+(*RolesServiceDeleteRequest)
+355) Reset
+(*RolesServiceDeleteResponse)
+356) String
+(*RolesServiceDeleteResponse)
+357) ProtoMessage
+(*RolesServiceDeleteResponse)
+358) ProtoReflect
+(*RolesServiceDeleteResponse)
+359) Descriptor
+(*RolesServiceDeleteResponse)
+360) Reset
+(*RolesServiceUserRolesRequest)
+361) String
+(*RolesServiceUserRolesRequest)
+362) ProtoMessage
+(*RolesServiceUserRolesRequest)
+363) ProtoReflect
+(*RolesServiceUserRolesRequest)
+364) Descriptor
+(*RolesServiceUserRolesRequest)
+365) GetUser
+(*RolesServiceUserRolesRequest)
+366) Reset
+(*RolesServiceUserRolesResponse)
+367) String
+(*RolesServiceUserRolesResponse)
+368) ProtoMessage
+(*RolesServiceUserRolesResponse)
+369) ProtoReflect
+(*RolesServiceUserRolesResponse)
+370) Descriptor
+(*RolesServiceUserRolesResponse)
+371) GetRoles
+(*RolesServiceUserRolesResponse)
+372) Reset
+(*RolesServiceUserRolesFastRequest)
+373) String
+(*RolesServiceUserRolesFastRequest)
+374) ProtoMessage
+(*RolesServiceUserRolesFastRequest)
+375) ProtoReflect
+(*RolesServiceUserRolesFastRequest)
+376) Descriptor
+(*RolesServiceUserRolesFastRequest)
+377) GetUser
+(*RolesServiceUserRolesFastRequest)
+378) Reset
+(*RolesServiceUserRolesFastResponse)
+379) String
+(*RolesServiceUserRolesFastResponse)
+380) ProtoMessage
+(*RolesServiceUserRolesFastResponse)
+381) ProtoReflect
+(*RolesServiceUserRolesFastResponse)
+382) Descriptor
+(*RolesServiceUserRolesFastResponse)
+383) GetRoles
+(*RolesServiceUserRolesFastResponse)
+384) 5
+init
+385) func1
+_RolesService_Get_Handler
+386) func1
+_RolesService_Create_Handler
+387) func1
+_RolesService_Update_Handler
+388) func1
+_RolesService_Delete_Handler
+389) func1
+file_cyp_cyp_rbac_v2_roles_proto_rawDescGZIP
+390) func1
+file_cyp_cyp_rbac_v2_permissions_proto_rawDescGZIP
+391) func1
+file_cyp_cyp_rbac_v2_operations_proto_rawDescGZIP
+392) func1
+file_cyp_cyp_rbac_v2_objects_proto_rawDescGZIP
+393) func1
+file_cyp_cyp_rbac_v2_matrix_proto_rawDescGZIP
+394) func1
+file_cyp_cyp_rbac_v2_app_config_proto_rawDescGZIP
+------------------------------------------------
+8. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/objects
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/objects
+PACKAGE FUNCTIONS:
+0) ReadObjectsFromFile
+1) ConvertObjectToString
+2) ParseObject
+PACKAGE METHODS:
+------------------------------------------------
+9. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/blockchain/internal/contract
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/blockchain/internal/contract
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) ReadRoles
+Client
+1) ReadMatrix
+Client
+2) ReadObjects
+Client
+3) ReadOperations
+Client
+4) SetRole
+Client
+5) DeleteRole
+Client
+6) SetMatrixRecord
+Client
+7) DeleteMatrixRecord
+Client
+8) ContractVersion
+Client
+9) ContractVersion
+(*Client)
+10) DeleteMatrixRecord
+(*Client)
+11) DeleteRole
+(*Client)
+12) ReadMatrix
+(*Client)
+13) ReadObjects
+(*Client)
+14) ReadOperations
+(*Client)
+15) ReadRoles
+(*Client)
+16) SetMatrixRecord
+(*Client)
+17) SetRole
+(*Client)
+------------------------------------------------
+10. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/rbac
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/rbac
+PACKAGE FUNCTIONS:
+0) NewFileReader
+1) findOperationsForRoles
+2) New
+PACKAGE METHODS:
+0) Error
+(*InvalidStateError)
+1) Errors
+(*InvalidStateError)
+2) RolesPath
+(*FileReader)
+3) MatrixPath
+(*FileReader)
+4) ObjectsPath
+(*FileReader)
+5) OperationsPath
+(*FileReader)
+6) ReadRoles
+(*FileReader)
+7) ReadMatrix
+(*FileReader)
+8) ReadObjects
+(*FileReader)
+9) ReadOperations
+(*FileReader)
+10) SetRole
+(*FileReader)
+11) func1
+(*FileReader).SetRole.Sort
+12) DeleteRole
+(*FileReader)
+13) func1
+(*FileReader).DeleteRole.Sort
+14) SetMatrixRecord
+(*FileReader)
+15) func1
+(*FileReader).SetMatrixRecord.Sort
+16) DeleteMatrixRecord
+(*FileReader)
+17) func1
+(*FileReader).DeleteMatrixRecord.Sort
+18) OperationsForRoles
+(*Service)
+19) deferwrap1
+(*Service).OperationsForRoles
+20) Reload
+(*Service)
+21) deferwrap1
+(*Service).Reload
+22) initReadOnlyFields
+(*Service)
+23) initReadOnlyRole
+(*Service)
+24) initReadOnlyObject
+(*Service)
+25) updateMaps
+(*Service)
+26) validateOperationsDuplicate
+(*Service)
+27) validateObjectsDuplicate
+(*Service)
+28) validateMatrixDuplicate
+(*Service)
+29) Objects
+(*Service)
+30) func1
+(*Service).Objects.Sort
+31) ObjectByID
+(*Service)
+32) deferwrap1
+(*Service).ObjectByID
+33) Matrix
+(*Service)
+34) func1
+(*Service).Matrix.Sort
+35) CheckAccess
+(*Service)
+36) MatrixByID
+(*Service)
+37) deferwrap1
+(*Service).MatrixByID
+38) Operations
+(*Service)
+39) func1
+(*Service).Operations.Sort
+40) OperationByID
+(*Service)
+41) deferwrap1
+(*Service).OperationByID
+42) CreateMatrix
+(*Service)
+43) deferwrap1
+(*Service).CreateMatrix
+44) readMatrixAsMap
+(*Service)
+45) UpdateMatrix
+(*Service)
+46) deferwrap1
+(*Service).UpdateMatrix
+47) DeleteMatrix
+(*Service)
+48) deferwrap1
+(*Service).DeleteMatrix
+49) validateRolesDuplicate
+(*Service)
+50) Roles
+(*Service)
+51) func1
+(*Service).Roles.Sort
+52) RoleByID
+(*Service)
+53) deferwrap1
+(*Service).RoleByID
+54) CreateRole
+(*Service)
+55) deferwrap1
+(*Service).CreateRole
+56) UpdateRole
+(*Service)
+57) deferwrap1
+(*Service).UpdateRole
+58) readRolesAsMap
+(*Service)
+59) DeleteRole
+(*Service)
+60) deferwrap1
+(*Service).DeleteRole
+61) func1
+findOperationsForRoles
+------------------------------------------------
+11. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/operations
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/operations
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) List
+Server
+1) Get
+Server
+2) sendListResponse
+Server
+3) Get
+(*Server)
+4) List
+(*Server)
+------------------------------------------------
+12. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/internal/viper
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/internal/viper
+PACKAGE FUNCTIONS:
+0) StringToLogLevelPbHook
+PACKAGE METHODS:
+------------------------------------------------
+13. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/objects
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/objects
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) List
+Server
+1) Get
+Server
+2) sendListResponse
+Server
+3) Get
+(*Server)
+4) List
+(*Server)
+------------------------------------------------
+14. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/permissions
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/permissions
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) OperationsForObject
+Server
+1) GetOperations
+Server
+2) OperationsForRoles
+Server
+3) GetOperations
+(*Server)
+4) OperationsForObject
+(*Server)
+5) OperationsForRoles
+(*Server)
+------------------------------------------------
+15. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/app
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/app
+PACKAGE FUNCTIONS:
+0) NewApp
+1) initNotificator
+2) notifyErrorStatus
+3) exitOnError
+4) fetchReadOnlyMatrix
+5) formErrAttr
+6) createDAOServiceWithFiles
+7) validateVersion
+PACKAGE METHODS:
+0) Wait
+(*app)
+1) Serve
+(*app)
+2) deferwrap1
+(*app).Serve
+3) configReload
+(*app)
+4) startAppServices
+(*app)
+5) gowrap1
+(*app).startAppServices
+6) startGRPCService
+(*app)
+7) gowrap1
+(*app).startGRPCService
+8) func1
+(*app).startGRPCService
+9) stopGRPCService
+(*app)
+10) gowrap2
+(*app).stopGRPCService
+11) func2
+(*app).stopGRPCService
+12) gowrap1
+(*app).stopGRPCService
+13) func1
+(*app).stopGRPCService
+14) newGRPCAPI
+(*app)
+15) func13
+(*app).newGRPCAPI.WithServices
+16) func12
+(*app).newGRPCAPI.WithStreamInterceptors
+17) func11
+(*app).newGRPCAPI.StreamContextAnnotator
+18) func10
+(*app).newGRPCAPI.WithStreamEventAnnotation
+19) func7
+(*app).newGRPCAPI.WithStreamInterceptors
+20) func15
+(*app).newGRPCAPI.GetLogOptionsDefault.WithLogOnEvents
+21) func6
+(*app).newGRPCAPI.WithUnaryInterceptors
+22) func5
+(*app).newGRPCAPI.UnaryContextAnnotator
+23) func4
+(*app).newGRPCAPI.WithUnaryEventAnnotation
+24) func1
+(*app).newGRPCAPI.WithUnaryInterceptors
+25) func14
+(*app).newGRPCAPI.GetLogOptionsDefault.WithLogOnEvents
+26) func1
+NewApp
+27) func2
+(*app).newGRPCAPI.WithUnaryEventTime
+28) func3
+(*app).newGRPCAPI.WithUnaryRequestIP
+29) func8
+(*app).newGRPCAPI.WithStreamEventType
+30) func9
+(*app).newGRPCAPI.WithStreamRequestIP
+------------------------------------------------
+16. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/operations
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/operations
+PACKAGE FUNCTIONS:
+0) ReadOperationsFromFile
+1) ConvertOperationToString
+2) ParseOperation
+PACKAGE METHODS:
+------------------------------------------------
+17. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/internal/sdnotify
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/internal/sdnotify
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) Close
+(*SdnotifyNoop)
+1) NotifyReady
+(*SdnotifyNoop)
+2) NotifyStopping
+(*SdnotifyNoop)
+3) NotifyReloading
+(*SdnotifyNoop)
+4) NotifyStatus
+(*SdnotifyNoop)
+5) NotifyErrno
+(*SdnotifyNoop)
+6) Close
+(*SdnotifyHandler)
+------------------------------------------------
+18. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/matrix
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/grpc/matrix
+PACKAGE FUNCTIONS:
+0) findRolesByGroup
+1) findRolesByUser
+PACKAGE METHODS:
+0) List
+Server
+1) Get
+Server
+2) Create
+Server
+3) Update
+Server
+4) Delete
+Server
+5) Access
+Server
+6) handleUserSubjectInfo
+Server
+7) sendListResponse
+Server
+8) Access
+(*Server)
+9) Create
+(*Server)
+10) Delete
+(*Server)
+11) Get
+(*Server)
+12) List
+(*Server)
+13) Update
+(*Server)
+------------------------------------------------
+19. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/settings
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/cmd/cyp-rbac/settings
+PACKAGE FUNCTIONS:
+0) extractEmbeddedConfig
+1) InitAppConfig
+2) ReloadAppConfig
+3) unmarshalCfg
+4) processReadFlags
+5) ReadInConfig
+6) readConfigDir
+7) mergeConfig
+8) validateConfig
+9) printVersion
+10) GetPathConfig
+11) GetContractConfig
+12) GetWalletConfig
+13) ReportDeprecatedConfigFields
+PACKAGE METHODS:
+0) func1
+mergeConfig
+1) Descriptor
+AppConfig
+2) Descriptor
+(*AppConfig)
+3) GetAudit
+AppConfig
+4) GetAudit
+(*AppConfig)
+5) GetContract
+AppConfig
+6) GetContract
+(*AppConfig)
+7) GetDac
+AppConfig
+8) GetDac
+(*AppConfig)
+9) GetGrpc
+AppConfig
+10) GetGrpc
+(*AppConfig)
+11) GetLogger
+AppConfig
+12) GetLogger
+(*AppConfig)
+13) GetPath
+AppConfig
+14) GetPath
+(*AppConfig)
+15) GetPprof
+AppConfig
+16) GetPprof
+(*AppConfig)
+17) GetPrometheus
+AppConfig
+18) GetPrometheus
+(*AppConfig)
+19) GetReadOnlyMatrix
+AppConfig
+20) GetReadOnlyMatrix
+(*AppConfig)
+21) GetSdnotify
+AppConfig
+22) GetSdnotify
+(*AppConfig)
+23) GetValidationEnabled
+AppConfig
+24) GetValidationEnabled
+(*AppConfig)
+25) GetWallet
+AppConfig
+26) GetWallet
+(*AppConfig)
+27) ProtoMessage
+AppConfig
+28) ProtoMessage
+(*AppConfig)
+29) ProtoReflect
+AppConfig
+30) ProtoReflect
+(*AppConfig)
+31) Reset
+AppConfig
+32) Reset
+(*AppConfig)
+33) String
+AppConfig
+34) String
+(*AppConfig)
+------------------------------------------------
+20. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/config
+PACKAGE FILEPATH: 
+PACKAGE FUNCTIONS:
+0) init
+PACKAGE METHODS:
+------------------------------------------------
+21. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/internal/audit/logger
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/internal/audit/logger
+PACKAGE FUNCTIONS:
+0) NewLogger
+PACKAGE METHODS:
+------------------------------------------------
+22. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/matrix
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/matrix
+PACKAGE FUNCTIONS:
+0) ReadMatrixFromFile
+1) WriteMatrixToFile
+2) ParseMatrix
+PACKAGE METHODS:
+0) deferwrap1
+WriteMatrixToFile
+------------------------------------------------
+23. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/internal/audit/annotator
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/internal/audit/annotator
+PACKAGE FUNCTIONS:
+0) withEvent
+PACKAGE METHODS:
+0) Context
+annotatedServerStream
+1) Context
+(*annotatedServerStream)
+2) RecvMsg
+annotatedServerStream
+3) RecvMsg
+(*annotatedServerStream)
+4) SendHeader
+annotatedServerStream
+5) SendHeader
+(*annotatedServerStream)
+6) SendMsg
+annotatedServerStream
+7) SendMsg
+(*annotatedServerStream)
+8) SetHeader
+annotatedServerStream
+9) SetHeader
+(*annotatedServerStream)
+10) SetTrailer
+annotatedServerStream
+11) SetTrailer
+(*annotatedServerStream)
+------------------------------------------------
+24. PACKAGE NAME: yadro.dev/cyp/cyp-rbac/v2/internal/audit/wrapper
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-rbac/v2/internal/audit/wrapper
+PACKAGE FUNCTIONS:
+0) stringSliceToSlogAttr
+1) NewInstance
+PACKAGE METHODS:
+0) log
+(*instance)

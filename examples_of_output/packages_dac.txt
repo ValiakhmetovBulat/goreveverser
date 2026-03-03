@@ -1,0 +1,2491 @@
+------------------------------------------------
+0. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/policy/history
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/policy/history
+PACKAGE FUNCTIONS:
+0) init
+1) NewManager
+PACKAGE METHODS:
+0) SetConfig
+(*manager)
+1) Get
+(*historyLines)
+2) readUserFile
+(*manager)
+3) func2
+(*manager).readUserFile.NewReader
+4) CheckCleartext
+(*manager)
+5) func1
+(*manager).CheckCleartext
+6) deferwrap1
+(*manager).CheckCleartext
+7) AddCleartext
+(*manager)
+8) deferwrap1
+(*manager).AddCleartext
+9) CleanHistory
+(*manager)
+10) deferwrap1
+(*manager).CleanHistory
+------------------------------------------------
+1. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/configs
+PACKAGE FILEPATH: 
+PACKAGE FUNCTIONS:
+0) init
+PACKAGE METHODS:
+------------------------------------------------
+2. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/health
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/health
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) Check
+(*Server)
+1) Watch
+(*Server)
+------------------------------------------------
+3. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/mkpasswd
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/mkpasswd
+PACKAGE FUNCTIONS:
+0) runMkpasswdCmd
+1) ValidateMkpasswdCmd
+2) Mkpasswd
+PACKAGE METHODS:
+------------------------------------------------
+4. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/faillock
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/faillock
+PACKAGE FUNCTIONS:
+0) CheckUserFaillockFile
+1) ClearUserLoginHistory
+2) readIntoVarUint64
+3) readIntoVarString
+4) ProcessTallyFile
+5) CheckLockTimestamps
+6) ReadTallies
+7) ClearFile
+PACKAGE METHODS:
+0) String
+Settings
+1) Get
+(*settingsProvider)
+2) Put
+(*settingsProvider)
+3) func1
+CheckLockTimestamps
+4) Flock
+(*SyscallLock)
+5) Truncate
+(*RealFileProvider)
+6) deferwrap1
+ClearFile
+7) String
+(*Settings)
+8) Chdir
+RealFileProvider
+9) Chdir
+(*RealFileProvider)
+10) Chmod
+RealFileProvider
+11) Chmod
+(*RealFileProvider)
+12) Chown
+RealFileProvider
+13) Chown
+(*RealFileProvider)
+14) Close
+RealFileProvider
+15) Close
+(*RealFileProvider)
+16) Fd
+RealFileProvider
+17) Fd
+(*RealFileProvider)
+18) Name
+RealFileProvider
+19) Name
+(*RealFileProvider)
+20) Read
+RealFileProvider
+21) Read
+(*RealFileProvider)
+22) ReadAt
+RealFileProvider
+23) ReadAt
+(*RealFileProvider)
+24) ReadDir
+RealFileProvider
+25) ReadDir
+(*RealFileProvider)
+26) ReadFrom
+RealFileProvider
+27) ReadFrom
+(*RealFileProvider)
+28) Readdir
+RealFileProvider
+29) Readdir
+(*RealFileProvider)
+30) Readdirnames
+RealFileProvider
+31) Readdirnames
+(*RealFileProvider)
+32) Seek
+RealFileProvider
+33) Seek
+(*RealFileProvider)
+34) SetDeadline
+RealFileProvider
+35) SetDeadline
+(*RealFileProvider)
+36) SetReadDeadline
+RealFileProvider
+37) SetReadDeadline
+(*RealFileProvider)
+38) SetWriteDeadline
+RealFileProvider
+39) SetWriteDeadline
+(*RealFileProvider)
+40) Stat
+RealFileProvider
+41) Stat
+(*RealFileProvider)
+42) Sync
+RealFileProvider
+43) Sync
+(*RealFileProvider)
+44) SyscallConn
+RealFileProvider
+45) SyscallConn
+(*RealFileProvider)
+46) Write
+RealFileProvider
+47) Write
+(*RealFileProvider)
+48) WriteAt
+RealFileProvider
+49) WriteAt
+(*RealFileProvider)
+50) WriteString
+RealFileProvider
+51) WriteString
+(*RealFileProvider)
+52) WriteTo
+RealFileProvider
+53) WriteTo
+(*RealFileProvider)
+------------------------------------------------
+5. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/logindefs
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/logindefs
+PACKAGE FUNCTIONS:
+0) init
+1) ReadDefinitions
+PACKAGE METHODS:
+0) ApplyDefinition
+(*Definitions)
+------------------------------------------------
+6. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/file
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/file
+PACKAGE FUNCTIONS:
+0) InitCommit
+1) NewCommit
+2) ReadFile
+3) WriteFile
+4) readOutput
+5) ClearFileUnderLock
+PACKAGE METHODS:
+0) Get
+(*lines)
+1) func2
+InitCommit.NewReader
+2) func2
+NewCommit.NewReader
+3) Clean
+Commit
+4) lock
+(*Commit)
+5) rollback
+Commit
+6) Commit
+(*Commit)
+7) func1
+(*Commit).Commit
+8) getEntryIndex
+Commit
+9) GetEntry
+(*Commit)
+10) func1
+(*Commit).GetEntry.newFilter
+11) AddEntry
+(*Commit)
+12) PutEntry
+(*Commit)
+13) func1
+(*Commit).PutEntry.newFilter
+14) RemoveEntry
+(*Commit)
+15) func1
+(*Commit).RemoveEntry.newFilter
+16) GetAllEntries
+File
+17) func2
+File.GetAllEntries.NewReader
+18) GetLocalEntries
+File
+19) func2
+File.GetLocalEntries.NewReader
+20) GetEntry
+File
+21) func2
+File.GetEntry.NewReader
+22) func1
+File.GetEntry.newFilter
+23) GetLocalEntry
+File
+24) func2
+File.GetLocalEntry.NewReader
+25) func1
+File.GetLocalEntry.newFilter
+26) deferwrap1
+ReadFile
+27) deferwrap1
+WriteFile
+28) deferwrap1
+ClearFileUnderLock
+29) func2
+(*Commit).Commit
+30) GetAllEntries
+(*File)
+31) GetEntry
+(*File)
+32) GetLocalEntries
+(*File)
+33) GetLocalEntry
+(*File)
+------------------------------------------------
+7. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/viper
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/viper
+PACKAGE FUNCTIONS:
+0) StringToLogLevelPbHook
+PACKAGE METHODS:
+------------------------------------------------
+8. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/shadow
+PACKAGE FILEPATH: .
+PACKAGE FUNCTIONS:
+0) _Cfunc_CString
+1) _Cfunc_free
+2) _Cfunc_getspnam
+3) _cgo_cmalloc
+4) GetGetentEntries
+5) makeEntry
+6) GetLibEntry
+PACKAGE METHODS:
+0) File
+Entry
+1) Key
+Entry
+2) String
+Entry
+3) IsEmpty
+Entry
+4) Put
+Entry
+5) Get
+(*Entry)
+6) Get
+(*Entries)
+7) func2
+GetLibEntry.GetLibEntry.func1
+8) File
+(*Entry)
+9) IsEmpty
+(*Entry)
+10) Key
+(*Entry)
+11) Put
+(*Entry)
+12) String
+(*Entry)
+------------------------------------------------
+9. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/pam
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/pam
+PACKAGE FUNCTIONS:
+0) Auth
+PACKAGE METHODS:
+0) func4
+Auth.checkMessageContains
+1) func3
+Auth.checkMessageContains
+2) func2
+Auth.checkMessageContains
+3) func1
+Auth
+------------------------------------------------
+10. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/file/atomicwrite
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/file/atomicwrite
+PACKAGE FUNCTIONS:
+0) GetFileModTime
+1) prepareBak
+2) prepareTmp
+3) setFileInfo
+4) AtomicWriteBak
+PACKAGE METHODS:
+0) deferwrap2
+prepareBak
+1) deferwrap1
+prepareBak
+2) deferwrap1
+prepareTmp
+3) deferwrap2
+AtomicWriteBak
+4) deferwrap1
+AtomicWriteBak
+------------------------------------------------
+11. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/audit/grpc
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/audit/grpc
+PACKAGE FUNCTIONS:
+0) WithUnaryEventTime
+1) WithStreamEventType
+2) WithUnaryRequestIP
+3) WithStreamRequestIP
+PACKAGE METHODS:
+0) Context
+annotatedServerStream
+1) Context
+(*annotatedServerStream)
+2) RecvMsg
+annotatedServerStream
+3) RecvMsg
+(*annotatedServerStream)
+4) SendHeader
+annotatedServerStream
+5) SendHeader
+(*annotatedServerStream)
+6) SendMsg
+annotatedServerStream
+7) SendMsg
+(*annotatedServerStream)
+8) SetHeader
+annotatedServerStream
+9) SetHeader
+(*annotatedServerStream)
+10) SetTrailer
+annotatedServerStream
+11) SetTrailer
+(*annotatedServerStream)
+------------------------------------------------
+12. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/policy/validator
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/policy/validator
+PACKAGE FUNCTIONS:
+0) checkLimits
+1) prepareRules
+2) NewValidatorWithDefaults
+PACKAGE METHODS:
+0) SetConfigWithDefaults
+(*validator)
+1) Validate
+validator
+2) Validate
+(*validator)
+------------------------------------------------
+13. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/buildinfo
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/buildinfo
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) BuildInfoGet
+(*service)
+------------------------------------------------
+14. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/sender
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/sender
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) sendBuf
+(*sender[go.shape.struct { Gid *int64 "json:\"gid,omitempty\""; IsLocal *bool "json:\"isLocal,omitempty\""; Name string "json:\"name,omitempty\""; Password *string "json:\"password,omitempty\""; PasswordHash *string "json:\"passwordHash,omitempty\""; UsersList []string "json:\"usersList\"" },go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Groups []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.Group "protobuf:\"bytes,1,rep,name=groups,proto3\" json:\"groups,omitempty\"" }])
+1) more
+(*sender[go.shape.struct { Gid *int64 "json:\"gid,omitempty\""; IsLocal *bool "json:\"isLocal,omitempty\""; Name string "json:\"name,omitempty\""; Password *string "json:\"password,omitempty\""; PasswordHash *string "json:\"passwordHash,omitempty\""; UsersList []string "json:\"usersList\"" },go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Groups []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.Group "protobuf:\"bytes,1,rep,name=groups,proto3\" json:\"groups,omitempty\"" }])
+2) SendStreamResponse
+(*sender[go.shape.struct { Gid *int64 "json:\"gid,omitempty\""; IsLocal *bool "json:\"isLocal,omitempty\""; Name string "json:\"name,omitempty\""; Password *string "json:\"password,omitempty\""; PasswordHash *string "json:\"passwordHash,omitempty\""; UsersList []string "json:\"usersList\"" },go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Groups []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.Group "protobuf:\"bytes,1,rep,name=groups,proto3\" json:\"groups,omitempty\"" }])
+3) SendStreamResponse
+(*sender[yadro.dev/cyp/cyp-dac/v2/internal/dac/common/models.Group,*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.Group,yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.GroupListResponse])
+4) sendBuf
+(*sender[go.shape.struct { *yadro.dev/cyp/cyp-dac/v2/internal/dac/common/models.User; IsBlocked bool; BlockedExpirationTime uint32; HasOtp bool },go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Users []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.ExtendedUser "protobuf:\"bytes,1,rep,name=users,proto3\" json:\"users,omitempty\"" }])
+5) more
+(*sender[go.shape.struct { *yadro.dev/cyp/cyp-dac/v2/internal/dac/common/models.User; IsBlocked bool; BlockedExpirationTime uint32; HasOtp bool },go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Users []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.ExtendedUser "protobuf:\"bytes,1,rep,name=users,proto3\" json:\"users,omitempty\"" }])
+6) SendStreamResponse
+(*sender[go.shape.struct { *yadro.dev/cyp/cyp-dac/v2/internal/dac/common/models.User; IsBlocked bool; BlockedExpirationTime uint32; HasOtp bool },go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Users []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.ExtendedUser "protobuf:\"bytes,1,rep,name=users,proto3\" json:\"users,omitempty\"" }])
+7) SendStreamResponse
+(*sender[yadro.dev/cyp/cyp-dac/v2/internal/dac/common/models.ExtendedUser,*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.ExtendedUser,yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.ExtendedUserListResponse])
+8) sendBuf
+(*sender[go.shape.e8352b2fae16bc4aef42f9df8617d2d5ba41927b3d0a32b04f5b259e669406d4,go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Users []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.User "protobuf:\"bytes,1,rep,name=users,proto3\" json:\"users,omitempty\"" }])
+9) more
+(*sender[go.shape.e8352b2fae16bc4aef42f9df8617d2d5ba41927b3d0a32b04f5b259e669406d4,go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Users []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.User "protobuf:\"bytes,1,rep,name=users,proto3\" json:\"users,omitempty\"" }])
+10) SendStreamResponse
+(*sender[go.shape.e8352b2fae16bc4aef42f9df8617d2d5ba41927b3d0a32b04f5b259e669406d4,go.shape.*uint8,go.shape.struct { yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.state google.golang.org/protobuf/internal/impl.MessageState; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.sizeCache int32; yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.unknownFields []uint8; Users []*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.User "protobuf:\"bytes,1,rep,name=users,proto3\" json:\"users,omitempty\"" }])
+11) SendStreamResponse
+(*sender[yadro.dev/cyp/cyp-dac/v2/internal/dac/common/models.User,*yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.User,yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2.UserListResponse])
+------------------------------------------------
+15. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/sdnotify
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/sdnotify
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) Close
+(*SdnotifyNoop)
+1) NotifyReady
+(*SdnotifyNoop)
+2) NotifyStopping
+(*SdnotifyNoop)
+3) NotifyReloading
+(*SdnotifyNoop)
+4) NotifyStatus
+(*SdnotifyNoop)
+5) NotifyErrno
+(*SdnotifyNoop)
+6) Close
+(*SdnotifyHandler)
+------------------------------------------------
+16. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/dac/common/models
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/dac/common/models
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) GetGid
+Group
+1) LogString
+PamSettings
+2) GetUID
+User
+3) GetGid
+(*Group)
+4) LogString
+(*PamSettings)
+5) GetUID
+(*User)
+6) GetUID
+ExtendedUser
+7) GetUID
+(*ExtendedUser)
+------------------------------------------------
+17. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/audit/logger
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/audit/logger
+PACKAGE FUNCTIONS:
+0) NewLogger
+PACKAGE METHODS:
+------------------------------------------------
+18. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/group
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/group
+PACKAGE FUNCTIONS:
+0) toGRPC
+PACKAGE METHODS:
+0) GroupList
+readServer
+1) GroupGet
+readServer
+2) GroupCreate
+writeServer
+3) GroupUpdate
+writeServer
+4) GroupDelete
+writeServer
+5) GroupSetUsers
+writeServer
+6) GroupSetAdmins
+writeServer
+7) usersToGroupError
+writeServer
+8) func1
+readServer.GroupList
+9) GroupGet
+(*readServer)
+10) GroupList
+(*readServer)
+11) GroupCreate
+(*writeServer)
+12) GroupDelete
+(*writeServer)
+13) GroupSetAdmins
+(*writeServer)
+14) GroupSetUsers
+(*writeServer)
+15) GroupUpdate
+(*writeServer)
+------------------------------------------------
+19. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/metrics
+PACKAGE FILEPATH: 
+PACKAGE FUNCTIONS:
+0) init
+PACKAGE METHODS:
+------------------------------------------------
+20. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/dac/common
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/dac/common
+PACKAGE FUNCTIONS:
+0) getPamSettings
+PACKAGE METHODS:
+0) GetPamSettings
+(*HandlerImpl)
+1) deferwrap1
+(*HandlerImpl).GetPamSettings
+2) PatchPamSettings
+(*HandlerImpl)
+3) deferwrap1
+(*HandlerImpl).PatchPamSettings
+------------------------------------------------
+21. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/passwd
+PACKAGE FILEPATH: .
+PACKAGE FUNCTIONS:
+0) _Cfunc_mygetpwnam_r
+1) _Cfunc_mygetpwuid_r
+2) _Cfunc_sysconf
+3) GetGetentEntries
+4) makeEntry
+5) GetLibEntry
+6) GetLibEntryByUid
+7) lookupUser
+8) _C_getpwnam_r
+9) lookupUserByUID
+PACKAGE METHODS:
+0) File
+Entry
+1) Key
+Entry
+2) IsEmpty
+Entry
+3) String
+Entry
+4) Put
+Entry
+5) Get
+(*Entry)
+6) Get
+(*Entries)
+7) deferwrap1
+GetLibEntry
+8) deferwrap1
+GetLibEntryByUid
+9) GetPwUID
+(*LibCPwUIDFetcher)
+10) File
+(*Entry)
+11) IsEmpty
+(*Entry)
+12) Key
+(*Entry)
+13) Put
+(*Entry)
+14) String
+(*Entry)
+------------------------------------------------
+22. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/filter
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/filter
+PACKAGE FUNCTIONS:
+0) FilterGroups[go.shape.*uint8]
+1) FilterUsers[go.shape.*uint8]
+PACKAGE METHODS:
+------------------------------------------------
+23. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/user
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/user
+PACKAGE FUNCTIONS:
+0) PrepareOtpEnableResponse
+1) toGRPC
+2) extendedUserToGRPC
+3) toStatusWithErrorReason
+PACKAGE METHODS:
+0) UserList
+readServer
+1) ExtendedUserList
+readServer
+2) UserGet
+readServer
+3) ExtendedUserGet
+readServer
+4) UserGetFast
+readServer
+5) UserCheck
+readServer
+6) UserCreate
+writeServer
+7) userCreateError
+writeServer
+8) UserUpdate
+writeServer
+9) userUpdateError
+writeServer
+10) UserDelete
+writeServer
+11) UserEnable
+writeServer
+12) UserDisable
+writeServer
+13) UserOtpEnable
+writeServer
+14) UserOtpDisable
+writeServer
+15) UserAuth
+authServer
+16) userAuthError
+authServer
+17) func1
+readServer.ExtendedUserList
+18) func1
+readServer.UserList
+19) ExtendedUserGet
+(*readServer)
+20) ExtendedUserList
+(*readServer)
+21) UserCheck
+(*readServer)
+22) UserGet
+(*readServer)
+23) UserGetFast
+(*readServer)
+24) UserList
+(*readServer)
+25) UserCreate
+(*writeServer)
+26) UserDelete
+(*writeServer)
+27) UserDisable
+(*writeServer)
+28) UserEnable
+(*writeServer)
+29) UserOtpDisable
+(*writeServer)
+30) UserOtpEnable
+(*writeServer)
+31) UserUpdate
+(*writeServer)
+32) UserAuth
+(*authServer)
+------------------------------------------------
+24. PACKAGE NAME: main
+PACKAGE FILEPATH: github.com/google/cel-go@v0.21.0/cel
+PACKAGE FUNCTIONS:
+0) init
+1) buildValidator
+2) newApp
+3) initNotificator
+4) notifyErrorStatus
+5) exitOnError
+6) newDACService
+7) grpcServices
+8) newGRPCAPI
+9) validateVersion
+10) getLogger
+11) getLoggerConfig
+12) getAuditLogger
+13) main
+14) extractEmbeddedConfig
+15) initVersionBuildinfo
+16) setupFlags
+17) initAppConfig
+18) reloadAppConfig
+19) unmarshalCfg
+20) processReadFlags
+21) readInConfig
+22) readConfigDir
+23) mergeConfig
+24) validateConfig
+25) printVersion
+26) fetchOtpConfig
+27) fetchPolicyValidatorConfig
+28) fetchPasswordHistoryConfig
+29) reportDeprecatedConfigFields
+PACKAGE METHODS:
+0) func2
+init.Variable
+1) func1
+init.Variable
+2) func7
+newGRPCAPI.WithServices
+3) func6
+newGRPCAPI.WithStreamInterceptors
+4) func5
+newGRPCAPI.StreamContextAnnotator
+5) func4
+newGRPCAPI.WithStreamInterceptors
+6) func9
+newGRPCAPI.GetLogOptionsDefault.WithLogOnEvents
+7) func3
+newGRPCAPI.WithUnaryInterceptors
+8) func2
+newGRPCAPI.UnaryContextAnnotator
+9) func1
+newGRPCAPI.WithUnaryInterceptors
+10) func8
+newGRPCAPI.GetLogOptionsDefault.WithLogOnEvents
+11) Wait
+(*app)
+12) Serve
+(*app)
+13) deferwrap1
+(*app).Serve
+14) startGRPCServices
+(*app)
+15) gowrap1
+(*app).startGRPCServices
+16) func1
+(*app).startGRPCServices
+17) startGRPCService
+(*app)
+18) stopGRPCService
+(*app)
+19) gowrap2
+(*app).stopGRPCService
+20) func2
+(*app).stopGRPCService
+21) gowrap1
+(*app).stopGRPCService
+22) func1
+(*app).stopGRPCService
+23) startAppServices
+(*app)
+24) gowrap1
+(*app).startAppServices
+25) configReload
+(*app)
+26) gowrap1
+main
+27) func1
+mergeConfig
+28) Descriptor
+AppConfig
+29) Descriptor
+(*AppConfig)
+30) GetAllowMissingGroups
+AppConfig
+31) GetAllowMissingGroups
+(*AppConfig)
+32) GetAudit
+AppConfig
+33) GetAudit
+(*AppConfig)
+34) GetFilterPath
+AppConfig
+35) GetFilterPath
+(*AppConfig)
+36) GetGrpc
+AppConfig
+37) GetGrpc
+(*AppConfig)
+38) GetLogger
+AppConfig
+39) GetLogger
+(*AppConfig)
+40) GetNamePolicy
+AppConfig
+41) GetNamePolicy
+(*AppConfig)
+42) GetPasswordPolicy
+AppConfig
+43) GetPasswordPolicy
+(*AppConfig)
+44) GetPprof
+AppConfig
+45) GetPprof
+(*AppConfig)
+46) GetPrometheus
+AppConfig
+47) GetPrometheus
+(*AppConfig)
+48) GetSdnotify
+AppConfig
+49) GetSdnotify
+(*AppConfig)
+50) GetSystem
+AppConfig
+51) GetSystem
+(*AppConfig)
+52) GetTotp
+AppConfig
+53) GetTotp
+(*AppConfig)
+54) ProtoMessage
+AppConfig
+55) ProtoMessage
+(*AppConfig)
+56) ProtoReflect
+AppConfig
+57) ProtoReflect
+(*AppConfig)
+58) Reset
+AppConfig
+59) Reset
+(*AppConfig)
+60) String
+AppConfig
+61) String
+(*AppConfig)
+------------------------------------------------
+25. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/gen/proto/cyp/cyp_dac/v2
+PACKAGE FUNCTIONS:
+0) init
+1) file_cyp_cyp_dac_v2_app_config_proto_rawDescGZIP
+2) file_cyp_cyp_dac_v2_app_config_proto_init
+3) file_cyp_cyp_dac_v2_auth_settings_proto_rawDescGZIP
+4) file_cyp_cyp_dac_v2_auth_settings_proto_init
+5) _AuthSettingsReadService_AuthSettingsGet_Handler
+6) _AuthSettingsWriteService_AuthSettingsUpdate_Handler
+7) file_cyp_cyp_dac_v2_buildinfo_proto_rawDescGZIP
+8) file_cyp_cyp_dac_v2_buildinfo_proto_init
+9) _BuildInfoService_BuildInfoGet_Handler
+10) file_cyp_cyp_dac_v2_error_reason_proto_rawDescGZIP
+11) file_cyp_cyp_dac_v2_error_reason_proto_init
+12) file_cyp_cyp_dac_v2_group_proto_rawDescGZIP
+13) file_cyp_cyp_dac_v2_group_proto_init
+14) _GroupReadService_GroupList_Handler
+15) _GroupReadService_GroupGet_Handler
+16) _GroupWriteService_GroupCreate_Handler
+17) _GroupWriteService_GroupUpdate_Handler
+18) _GroupWriteService_GroupSetUsers_Handler
+19) _GroupWriteService_GroupSetAdmins_Handler
+20) _GroupWriteService_GroupDelete_Handler
+21) file_cyp_cyp_dac_v2_user_proto_rawDescGZIP
+22) file_cyp_cyp_dac_v2_user_proto_init
+23) _UserReadService_UserList_Handler
+24) _UserReadService_ExtendedUserList_Handler
+25) _UserReadService_UserGet_Handler
+26) _UserReadService_ExtendedUserGet_Handler
+27) _UserReadService_UserGetFast_Handler
+28) _UserReadService_UserCheck_Handler
+29) _UserWriteService_UserCreate_Handler
+30) _UserWriteService_UserUpdate_Handler
+31) _UserWriteService_UserDelete_Handler
+32) _UserWriteService_UserEnable_Handler
+33) _UserWriteService_UserDisable_Handler
+34) _UserWriteService_UserOtpEnable_Handler
+35) _UserWriteService_UserOtpDisable_Handler
+36) _UserAuthService_UserAuth_Handler
+PACKAGE METHODS:
+0) Reset
+(*ApplicationConfiguration)
+1) String
+(*ApplicationConfiguration)
+2) ProtoMessage
+(*ApplicationConfiguration)
+3) ProtoReflect
+(*ApplicationConfiguration)
+4) Descriptor
+(*ApplicationConfiguration)
+5) GetLogger
+(*ApplicationConfiguration)
+6) GetGrpc
+(*ApplicationConfiguration)
+7) GetPprof
+(*ApplicationConfiguration)
+8) GetPrometheus
+(*ApplicationConfiguration)
+9) GetFilterPath
+(*ApplicationConfiguration)
+10) GetTotp
+(*ApplicationConfiguration)
+11) GetSystem
+(*ApplicationConfiguration)
+12) GetPasswordPolicy
+(*ApplicationConfiguration)
+13) GetNamePolicy
+(*ApplicationConfiguration)
+14) GetAudit
+(*ApplicationConfiguration)
+15) GetAllowMissingGroups
+(*ApplicationConfiguration)
+16) GetSdnotify
+(*ApplicationConfiguration)
+17) Reset
+(*LoggerConfig)
+18) String
+(*LoggerConfig)
+19) ProtoMessage
+(*LoggerConfig)
+20) ProtoReflect
+(*LoggerConfig)
+21) Descriptor
+(*LoggerConfig)
+22) GetLevel
+(*LoggerConfig)
+23) GetStdout
+(*LoggerConfig)
+24) GetSyslog
+(*LoggerConfig)
+25) GetJournal
+(*LoggerConfig)
+26) GetNoLogTags
+(*LoggerConfig)
+27) GetDestination
+(*LoggerConfig)
+28) Reset
+(*GrpcConfig)
+29) String
+(*GrpcConfig)
+30) ProtoMessage
+(*GrpcConfig)
+31) ProtoReflect
+(*GrpcConfig)
+32) Descriptor
+(*GrpcConfig)
+33) GetListeners
+(*GrpcConfig)
+34) GetEnabled
+(*GrpcConfig)
+35) Reset
+(*PprofConfig)
+36) String
+(*PprofConfig)
+37) ProtoMessage
+(*PprofConfig)
+38) ProtoReflect
+(*PprofConfig)
+39) Descriptor
+(*PprofConfig)
+40) GetEnabled
+(*PprofConfig)
+41) GetAddress
+(*PprofConfig)
+42) GetShutdownTimeout
+(*PprofConfig)
+43) Reset
+(*PromConfig)
+44) String
+(*PromConfig)
+45) ProtoMessage
+(*PromConfig)
+46) ProtoReflect
+(*PromConfig)
+47) Descriptor
+(*PromConfig)
+48) GetEnabled
+(*PromConfig)
+49) GetAddress
+(*PromConfig)
+50) GetShutdownTimeout
+(*PromConfig)
+51) Reset
+(*TotpConfig)
+52) String
+(*TotpConfig)
+53) ProtoMessage
+(*TotpConfig)
+54) ProtoReflect
+(*TotpConfig)
+55) Descriptor
+(*TotpConfig)
+56) GetEnabled
+(*TotpConfig)
+57) GetDigits
+(*TotpConfig)
+58) GetTimeStep
+(*TotpConfig)
+59) GetUsersFile
+(*TotpConfig)
+60) Reset
+(*SystemConfig)
+61) String
+(*SystemConfig)
+62) ProtoMessage
+(*SystemConfig)
+63) ProtoReflect
+(*SystemConfig)
+64) Descriptor
+(*SystemConfig)
+65) GetMkpasswdCmd
+(*SystemConfig)
+66) Reset
+(*PasswordPolicy)
+67) String
+(*PasswordPolicy)
+68) ProtoMessage
+(*PasswordPolicy)
+69) ProtoReflect
+(*PasswordPolicy)
+70) Descriptor
+(*PasswordPolicy)
+71) GetValidation
+(*PasswordPolicy)
+72) GetHistory
+(*PasswordPolicy)
+73) Reset
+(*ValidationConfig)
+74) String
+(*ValidationConfig)
+75) ProtoMessage
+(*ValidationConfig)
+76) ProtoReflect
+(*ValidationConfig)
+77) Descriptor
+(*ValidationConfig)
+78) GetRules
+(*ValidationConfig)
+79) GetParams
+(*ValidationConfig)
+80) Reset
+(*HistoryConfig)
+81) String
+(*HistoryConfig)
+82) ProtoMessage
+(*HistoryConfig)
+83) ProtoReflect
+(*HistoryConfig)
+84) Descriptor
+(*HistoryConfig)
+85) GetEnabled
+(*HistoryConfig)
+86) GetDir
+(*HistoryConfig)
+87) GetLen
+(*HistoryConfig)
+88) Reset
+(*NamePolicy)
+89) String
+(*NamePolicy)
+90) ProtoMessage
+(*NamePolicy)
+91) ProtoReflect
+(*NamePolicy)
+92) Descriptor
+(*NamePolicy)
+93) GetUserName
+(*NamePolicy)
+94) GetGroupName
+(*NamePolicy)
+95) Reset
+(*UserNameConfig)
+96) String
+(*UserNameConfig)
+97) ProtoMessage
+(*UserNameConfig)
+98) ProtoReflect
+(*UserNameConfig)
+99) Descriptor
+(*UserNameConfig)
+100) GetRules
+(*UserNameConfig)
+101) GetParams
+(*UserNameConfig)
+102) Reset
+(*GroupNameConfig)
+103) String
+(*GroupNameConfig)
+104) ProtoMessage
+(*GroupNameConfig)
+105) ProtoReflect
+(*GroupNameConfig)
+106) Descriptor
+(*GroupNameConfig)
+107) GetRules
+(*GroupNameConfig)
+108) GetParams
+(*GroupNameConfig)
+109) Reset
+(*RuleConfig)
+110) String
+(*RuleConfig)
+111) ProtoMessage
+(*RuleConfig)
+112) ProtoReflect
+(*RuleConfig)
+113) Descriptor
+(*RuleConfig)
+114) GetExpression
+(*RuleConfig)
+115) GetMessage
+(*RuleConfig)
+116) Reset
+(*ParamConfig)
+117) String
+(*ParamConfig)
+118) ProtoMessage
+(*ParamConfig)
+119) ProtoReflect
+(*ParamConfig)
+120) Descriptor
+(*ParamConfig)
+121) GetName
+(*ParamConfig)
+122) GetValue
+(*ParamConfig)
+123) Reset
+(*AuditLoggerConfig)
+124) String
+(*AuditLoggerConfig)
+125) ProtoMessage
+(*AuditLoggerConfig)
+126) ProtoReflect
+(*AuditLoggerConfig)
+127) Descriptor
+(*AuditLoggerConfig)
+128) GetEnabled
+(*AuditLoggerConfig)
+129) GetSyslog
+(*AuditLoggerConfig)
+130) Reset
+(*AuditLoggerConfig_SyslogConfig)
+131) String
+(*AuditLoggerConfig_SyslogConfig)
+132) ProtoMessage
+(*AuditLoggerConfig_SyslogConfig)
+133) ProtoReflect
+(*AuditLoggerConfig_SyslogConfig)
+134) Descriptor
+(*AuditLoggerConfig_SyslogConfig)
+135) GetAppName
+(*AuditLoggerConfig_SyslogConfig)
+136) GetFacility
+(*AuditLoggerConfig_SyslogConfig)
+137) 0
+init
+138) Reset
+(*AuthSettings)
+139) String
+(*AuthSettings)
+140) ProtoMessage
+(*AuthSettings)
+141) ProtoReflect
+(*AuthSettings)
+142) Descriptor
+(*AuthSettings)
+143) GetMaxAuthTries
+(*AuthSettings)
+144) GetLockTimeout
+(*AuthSettings)
+145) GetFailInterval
+(*AuthSettings)
+146) GetNoPermanentLockGroup
+(*AuthSettings)
+147) GetGroupLockTimeout
+(*AuthSettings)
+148) Reset
+(*AuthSettingsGetRequest)
+149) String
+(*AuthSettingsGetRequest)
+150) ProtoMessage
+(*AuthSettingsGetRequest)
+151) ProtoReflect
+(*AuthSettingsGetRequest)
+152) Descriptor
+(*AuthSettingsGetRequest)
+153) Reset
+(*AuthSettingsGetResponse)
+154) String
+(*AuthSettingsGetResponse)
+155) ProtoMessage
+(*AuthSettingsGetResponse)
+156) ProtoReflect
+(*AuthSettingsGetResponse)
+157) Descriptor
+(*AuthSettingsGetResponse)
+158) GetSettings
+(*AuthSettingsGetResponse)
+159) Reset
+(*AuthSettingsUpdateRequest)
+160) String
+(*AuthSettingsUpdateRequest)
+161) ProtoMessage
+(*AuthSettingsUpdateRequest)
+162) ProtoReflect
+(*AuthSettingsUpdateRequest)
+163) Descriptor
+(*AuthSettingsUpdateRequest)
+164) GetSettings
+(*AuthSettingsUpdateRequest)
+165) Reset
+(*AuthSettingsUpdateResponse)
+166) String
+(*AuthSettingsUpdateResponse)
+167) ProtoMessage
+(*AuthSettingsUpdateResponse)
+168) ProtoReflect
+(*AuthSettingsUpdateResponse)
+169) Descriptor
+(*AuthSettingsUpdateResponse)
+170) GetSettings
+(*AuthSettingsUpdateResponse)
+171) 1
+init
+172) func1
+_AuthSettingsReadService_AuthSettingsGet_Handler
+173) func1
+_AuthSettingsWriteService_AuthSettingsUpdate_Handler
+174) Reset
+(*BuildInfoGetRequest)
+175) String
+(*BuildInfoGetRequest)
+176) ProtoMessage
+(*BuildInfoGetRequest)
+177) ProtoReflect
+(*BuildInfoGetRequest)
+178) Descriptor
+(*BuildInfoGetRequest)
+179) Reset
+(*BuildInfoGetResponse)
+180) String
+(*BuildInfoGetResponse)
+181) ProtoMessage
+(*BuildInfoGetResponse)
+182) ProtoReflect
+(*BuildInfoGetResponse)
+183) Descriptor
+(*BuildInfoGetResponse)
+184) GetBuildinfo
+(*BuildInfoGetResponse)
+185) 2
+init
+186) func1
+_BuildInfoService_BuildInfoGet_Handler
+187) Enum
+ErrorReason
+188) String
+ErrorReason
+189) Descriptor
+ErrorReason
+190) Type
+ErrorReason
+191) Number
+ErrorReason
+192) EnumDescriptor
+ErrorReason
+193) 3
+init
+194) Reset
+(*Group)
+195) String
+(*Group)
+196) ProtoMessage
+(*Group)
+197) ProtoReflect
+(*Group)
+198) Descriptor
+(*Group)
+199) GetName
+(*Group)
+200) GetGid
+(*Group)
+201) GetIsLocal
+(*Group)
+202) GetPassword
+(*Group)
+203) GetPasswordHash
+(*Group)
+204) GetUsers
+(*Group)
+205) GetAdmin
+(*Group)
+206) Reset
+(*GroupListRequest)
+207) String
+(*GroupListRequest)
+208) ProtoMessage
+(*GroupListRequest)
+209) ProtoReflect
+(*GroupListRequest)
+210) Descriptor
+(*GroupListRequest)
+211) GetIncludeSystem
+(*GroupListRequest)
+212) GetSkipRemote
+(*GroupListRequest)
+213) Reset
+(*GroupListResponse)
+214) String
+(*GroupListResponse)
+215) ProtoMessage
+(*GroupListResponse)
+216) ProtoReflect
+(*GroupListResponse)
+217) Descriptor
+(*GroupListResponse)
+218) GetGroups
+(*GroupListResponse)
+219) Reset
+(*GroupGetRequest)
+220) String
+(*GroupGetRequest)
+221) ProtoMessage
+(*GroupGetRequest)
+222) ProtoReflect
+(*GroupGetRequest)
+223) Descriptor
+(*GroupGetRequest)
+224) GetName
+(*GroupGetRequest)
+225) Reset
+(*GroupGetResponse)
+226) String
+(*GroupGetResponse)
+227) ProtoMessage
+(*GroupGetResponse)
+228) ProtoReflect
+(*GroupGetResponse)
+229) Descriptor
+(*GroupGetResponse)
+230) GetGroup
+(*GroupGetResponse)
+231) Reset
+(*GroupCreateRequest)
+232) String
+(*GroupCreateRequest)
+233) ProtoMessage
+(*GroupCreateRequest)
+234) ProtoReflect
+(*GroupCreateRequest)
+235) Descriptor
+(*GroupCreateRequest)
+236) GetGroup
+(*GroupCreateRequest)
+237) Reset
+(*GroupCreateResponse)
+238) String
+(*GroupCreateResponse)
+239) ProtoMessage
+(*GroupCreateResponse)
+240) ProtoReflect
+(*GroupCreateResponse)
+241) Descriptor
+(*GroupCreateResponse)
+242) GetGroup
+(*GroupCreateResponse)
+243) Reset
+(*GroupUpdateRequest)
+244) String
+(*GroupUpdateRequest)
+245) ProtoMessage
+(*GroupUpdateRequest)
+246) ProtoReflect
+(*GroupUpdateRequest)
+247) Descriptor
+(*GroupUpdateRequest)
+248) GetName
+(*GroupUpdateRequest)
+249) GetGroup
+(*GroupUpdateRequest)
+250) Reset
+(*GroupUpdateResponse)
+251) String
+(*GroupUpdateResponse)
+252) ProtoMessage
+(*GroupUpdateResponse)
+253) ProtoReflect
+(*GroupUpdateResponse)
+254) Descriptor
+(*GroupUpdateResponse)
+255) GetGroup
+(*GroupUpdateResponse)
+256) Reset
+(*GroupDeleteRequest)
+257) String
+(*GroupDeleteRequest)
+258) ProtoMessage
+(*GroupDeleteRequest)
+259) ProtoReflect
+(*GroupDeleteRequest)
+260) Descriptor
+(*GroupDeleteRequest)
+261) GetName
+(*GroupDeleteRequest)
+262) Reset
+(*GroupDeleteResponse)
+263) String
+(*GroupDeleteResponse)
+264) ProtoMessage
+(*GroupDeleteResponse)
+265) ProtoReflect
+(*GroupDeleteResponse)
+266) Descriptor
+(*GroupDeleteResponse)
+267) Reset
+(*GroupSetUsersRequest)
+268) String
+(*GroupSetUsersRequest)
+269) ProtoMessage
+(*GroupSetUsersRequest)
+270) ProtoReflect
+(*GroupSetUsersRequest)
+271) Descriptor
+(*GroupSetUsersRequest)
+272) GetName
+(*GroupSetUsersRequest)
+273) GetUsers
+(*GroupSetUsersRequest)
+274) Reset
+(*GroupSetUsersResponse)
+275) String
+(*GroupSetUsersResponse)
+276) ProtoMessage
+(*GroupSetUsersResponse)
+277) ProtoReflect
+(*GroupSetUsersResponse)
+278) Descriptor
+(*GroupSetUsersResponse)
+279) Reset
+(*GroupSetAdminsRequest)
+280) String
+(*GroupSetAdminsRequest)
+281) ProtoMessage
+(*GroupSetAdminsRequest)
+282) ProtoReflect
+(*GroupSetAdminsRequest)
+283) Descriptor
+(*GroupSetAdminsRequest)
+284) GetName
+(*GroupSetAdminsRequest)
+285) GetAdmins
+(*GroupSetAdminsRequest)
+286) Reset
+(*GroupSetAdminsResponse)
+287) String
+(*GroupSetAdminsResponse)
+288) ProtoMessage
+(*GroupSetAdminsResponse)
+289) ProtoReflect
+(*GroupSetAdminsResponse)
+290) Descriptor
+(*GroupSetAdminsResponse)
+291) 4
+init
+292) func1
+_GroupReadService_GroupGet_Handler
+293) func1
+_GroupWriteService_GroupCreate_Handler
+294) func1
+_GroupWriteService_GroupUpdate_Handler
+295) func1
+_GroupWriteService_GroupSetUsers_Handler
+296) func1
+_GroupWriteService_GroupSetAdmins_Handler
+297) func1
+_GroupWriteService_GroupDelete_Handler
+298) Reset
+(*User)
+299) String
+(*User)
+300) ProtoMessage
+(*User)
+301) ProtoReflect
+(*User)
+302) Descriptor
+(*User)
+303) GetName
+(*User)
+304) GetUid
+(*User)
+305) GetGid
+(*User)
+306) GetGecos
+(*User)
+307) GetIsLocal
+(*User)
+308) GetHome
+(*User)
+309) GetShell
+(*User)
+310) GetPassword
+(*User)
+311) GetPasswordHash
+(*User)
+312) GetPasswdMin
+(*User)
+313) GetPasswdMax
+(*User)
+314) GetPasswdWarning
+(*User)
+315) GetPasswdInactive
+(*User)
+316) GetPasswdChange
+(*User)
+317) GetExpiration
+(*User)
+318) GetGroupIds
+(*User)
+319) GetGroupNames
+(*User)
+320) Reset
+(*ExtendedUser)
+321) String
+(*ExtendedUser)
+322) ProtoMessage
+(*ExtendedUser)
+323) ProtoReflect
+(*ExtendedUser)
+324) Descriptor
+(*ExtendedUser)
+325) GetName
+(*ExtendedUser)
+326) GetUid
+(*ExtendedUser)
+327) GetGid
+(*ExtendedUser)
+328) GetGecos
+(*ExtendedUser)
+329) GetIsLocal
+(*ExtendedUser)
+330) GetHome
+(*ExtendedUser)
+331) GetShell
+(*ExtendedUser)
+332) GetPassword
+(*ExtendedUser)
+333) GetPasswordHash
+(*ExtendedUser)
+334) GetPasswdMin
+(*ExtendedUser)
+335) GetPasswdMax
+(*ExtendedUser)
+336) GetPasswdWarning
+(*ExtendedUser)
+337) GetPasswdInactive
+(*ExtendedUser)
+338) GetPasswdChange
+(*ExtendedUser)
+339) GetExpiration
+(*ExtendedUser)
+340) GetGroupIds
+(*ExtendedUser)
+341) GetGroupNames
+(*ExtendedUser)
+342) GetIsBlocked
+(*ExtendedUser)
+343) GetBlockedExpirationTime
+(*ExtendedUser)
+344) GetHasOtp
+(*ExtendedUser)
+345) Reset
+(*UserWithoutGroup)
+346) String
+(*UserWithoutGroup)
+347) ProtoMessage
+(*UserWithoutGroup)
+348) ProtoReflect
+(*UserWithoutGroup)
+349) Descriptor
+(*UserWithoutGroup)
+350) GetName
+(*UserWithoutGroup)
+351) GetUid
+(*UserWithoutGroup)
+352) GetGid
+(*UserWithoutGroup)
+353) GetGecos
+(*UserWithoutGroup)
+354) GetIsLocal
+(*UserWithoutGroup)
+355) GetHome
+(*UserWithoutGroup)
+356) GetShell
+(*UserWithoutGroup)
+357) GetPasswordHash
+(*UserWithoutGroup)
+358) GetPasswdMin
+(*UserWithoutGroup)
+359) GetPasswdMax
+(*UserWithoutGroup)
+360) GetPasswdWarning
+(*UserWithoutGroup)
+361) GetPasswdInactive
+(*UserWithoutGroup)
+362) GetPasswdChange
+(*UserWithoutGroup)
+363) GetExpiration
+(*UserWithoutGroup)
+364) GetIsBlocked
+(*UserWithoutGroup)
+365) GetBlockedExpirationTime
+(*UserWithoutGroup)
+366) GetHasOtp
+(*UserWithoutGroup)
+367) Reset
+(*UserListRequest)
+368) String
+(*UserListRequest)
+369) ProtoMessage
+(*UserListRequest)
+370) ProtoReflect
+(*UserListRequest)
+371) Descriptor
+(*UserListRequest)
+372) GetIncludeSystem
+(*UserListRequest)
+373) GetSkipRemote
+(*UserListRequest)
+374) Reset
+(*UserListResponse)
+375) String
+(*UserListResponse)
+376) ProtoMessage
+(*UserListResponse)
+377) ProtoReflect
+(*UserListResponse)
+378) Descriptor
+(*UserListResponse)
+379) GetUsers
+(*UserListResponse)
+380) Reset
+(*ExtendedUserListRequest)
+381) String
+(*ExtendedUserListRequest)
+382) ProtoMessage
+(*ExtendedUserListRequest)
+383) ProtoReflect
+(*ExtendedUserListRequest)
+384) Descriptor
+(*ExtendedUserListRequest)
+385) GetIncludeSystem
+(*ExtendedUserListRequest)
+386) GetSkipRemote
+(*ExtendedUserListRequest)
+387) Reset
+(*ExtendedUserListResponse)
+388) String
+(*ExtendedUserListResponse)
+389) ProtoMessage
+(*ExtendedUserListResponse)
+390) ProtoReflect
+(*ExtendedUserListResponse)
+391) Descriptor
+(*ExtendedUserListResponse)
+392) GetUsers
+(*ExtendedUserListResponse)
+393) Reset
+(*UserCreateRequest)
+394) String
+(*UserCreateRequest)
+395) ProtoMessage
+(*UserCreateRequest)
+396) ProtoReflect
+(*UserCreateRequest)
+397) Descriptor
+(*UserCreateRequest)
+398) GetUser
+(*UserCreateRequest)
+399) Reset
+(*UserCreateResponse)
+400) String
+(*UserCreateResponse)
+401) ProtoMessage
+(*UserCreateResponse)
+402) ProtoReflect
+(*UserCreateResponse)
+403) Descriptor
+(*UserCreateResponse)
+404) GetUser
+(*UserCreateResponse)
+405) Reset
+(*UserGetRequest)
+406) String
+(*UserGetRequest)
+407) ProtoMessage
+(*UserGetRequest)
+408) ProtoReflect
+(*UserGetRequest)
+409) Descriptor
+(*UserGetRequest)
+410) GetName
+(*UserGetRequest)
+411) GetIncludeSystem
+(*UserGetRequest)
+412) Reset
+(*UserGetResponse)
+413) String
+(*UserGetResponse)
+414) ProtoMessage
+(*UserGetResponse)
+415) ProtoReflect
+(*UserGetResponse)
+416) Descriptor
+(*UserGetResponse)
+417) GetUser
+(*UserGetResponse)
+418) GetHasOtp
+(*UserGetResponse)
+419) Reset
+(*ExtendedUserGetRequest)
+420) String
+(*ExtendedUserGetRequest)
+421) ProtoMessage
+(*ExtendedUserGetRequest)
+422) ProtoReflect
+(*ExtendedUserGetRequest)
+423) Descriptor
+(*ExtendedUserGetRequest)
+424) GetName
+(*ExtendedUserGetRequest)
+425) GetIncludeSystem
+(*ExtendedUserGetRequest)
+426) Reset
+(*ExtendedUserGetResponse)
+427) String
+(*ExtendedUserGetResponse)
+428) ProtoMessage
+(*ExtendedUserGetResponse)
+429) ProtoReflect
+(*ExtendedUserGetResponse)
+430) Descriptor
+(*ExtendedUserGetResponse)
+431) GetUser
+(*ExtendedUserGetResponse)
+432) Reset
+(*UserGetFastRequest)
+433) String
+(*UserGetFastRequest)
+434) ProtoMessage
+(*UserGetFastRequest)
+435) ProtoReflect
+(*UserGetFastRequest)
+436) Descriptor
+(*UserGetFastRequest)
+437) GetName
+(*UserGetFastRequest)
+438) Reset
+(*UserGetFastResponse)
+439) String
+(*UserGetFastResponse)
+440) ProtoMessage
+(*UserGetFastResponse)
+441) ProtoReflect
+(*UserGetFastResponse)
+442) Descriptor
+(*UserGetFastResponse)
+443) GetUser
+(*UserGetFastResponse)
+444) Reset
+(*UserUpdateRequest)
+445) String
+(*UserUpdateRequest)
+446) ProtoMessage
+(*UserUpdateRequest)
+447) ProtoReflect
+(*UserUpdateRequest)
+448) Descriptor
+(*UserUpdateRequest)
+449) GetName
+(*UserUpdateRequest)
+450) GetUser
+(*UserUpdateRequest)
+451) Reset
+(*UserUpdateResponse)
+452) String
+(*UserUpdateResponse)
+453) ProtoMessage
+(*UserUpdateResponse)
+454) ProtoReflect
+(*UserUpdateResponse)
+455) Descriptor
+(*UserUpdateResponse)
+456) GetUser
+(*UserUpdateResponse)
+457) Reset
+(*UserDeleteRequest)
+458) String
+(*UserDeleteRequest)
+459) ProtoMessage
+(*UserDeleteRequest)
+460) ProtoReflect
+(*UserDeleteRequest)
+461) Descriptor
+(*UserDeleteRequest)
+462) GetName
+(*UserDeleteRequest)
+463) Reset
+(*UserDeleteResponse)
+464) String
+(*UserDeleteResponse)
+465) ProtoMessage
+(*UserDeleteResponse)
+466) ProtoReflect
+(*UserDeleteResponse)
+467) Descriptor
+(*UserDeleteResponse)
+468) Reset
+(*UserAuthRequest)
+469) String
+(*UserAuthRequest)
+470) ProtoMessage
+(*UserAuthRequest)
+471) ProtoReflect
+(*UserAuthRequest)
+472) Descriptor
+(*UserAuthRequest)
+473) GetName
+(*UserAuthRequest)
+474) GetIncludeSystem
+(*UserAuthRequest)
+475) GetCredentials
+(*UserAuthRequest)
+476) Reset
+(*UserAuthResponse)
+477) String
+(*UserAuthResponse)
+478) ProtoMessage
+(*UserAuthResponse)
+479) ProtoReflect
+(*UserAuthResponse)
+480) Descriptor
+(*UserAuthResponse)
+481) Reset
+(*UserAuthCredentials)
+482) String
+(*UserAuthCredentials)
+483) ProtoMessage
+(*UserAuthCredentials)
+484) ProtoReflect
+(*UserAuthCredentials)
+485) Descriptor
+(*UserAuthCredentials)
+486) GetPassword
+(*UserAuthCredentials)
+487) Reset
+(*UserEnableRequest)
+488) String
+(*UserEnableRequest)
+489) ProtoMessage
+(*UserEnableRequest)
+490) ProtoReflect
+(*UserEnableRequest)
+491) Descriptor
+(*UserEnableRequest)
+492) GetName
+(*UserEnableRequest)
+493) GetEnableParams
+(*UserEnableRequest)
+494) Reset
+(*UserEnableParams)
+495) String
+(*UserEnableParams)
+496) ProtoMessage
+(*UserEnableParams)
+497) ProtoReflect
+(*UserEnableParams)
+498) Descriptor
+(*UserEnableParams)
+499) GetExpirationDate
+(*UserEnableParams)
+500) Reset
+(*UserEnableResponse)
+501) String
+(*UserEnableResponse)
+502) ProtoMessage
+(*UserEnableResponse)
+503) ProtoReflect
+(*UserEnableResponse)
+504) Descriptor
+(*UserEnableResponse)
+505) Reset
+(*UserDisableRequest)
+506) String
+(*UserDisableRequest)
+507) ProtoMessage
+(*UserDisableRequest)
+508) ProtoReflect
+(*UserDisableRequest)
+509) Descriptor
+(*UserDisableRequest)
+510) GetName
+(*UserDisableRequest)
+511) Reset
+(*UserDisableResponse)
+512) String
+(*UserDisableResponse)
+513) ProtoMessage
+(*UserDisableResponse)
+514) ProtoReflect
+(*UserDisableResponse)
+515) Descriptor
+(*UserDisableResponse)
+516) Reset
+(*UserCheckRequest)
+517) String
+(*UserCheckRequest)
+518) ProtoMessage
+(*UserCheckRequest)
+519) ProtoReflect
+(*UserCheckRequest)
+520) Descriptor
+(*UserCheckRequest)
+521) GetName
+(*UserCheckRequest)
+522) Reset
+(*UserCheckResponse)
+523) String
+(*UserCheckResponse)
+524) ProtoMessage
+(*UserCheckResponse)
+525) ProtoReflect
+(*UserCheckResponse)
+526) Descriptor
+(*UserCheckResponse)
+527) GetIsBlocked
+(*UserCheckResponse)
+528) GetExpiration
+(*UserCheckResponse)
+529) Reset
+(*UserOtpEnableRequest)
+530) String
+(*UserOtpEnableRequest)
+531) ProtoMessage
+(*UserOtpEnableRequest)
+532) ProtoReflect
+(*UserOtpEnableRequest)
+533) Descriptor
+(*UserOtpEnableRequest)
+534) GetName
+(*UserOtpEnableRequest)
+535) Reset
+(*UserOtpEnableResponse)
+536) String
+(*UserOtpEnableResponse)
+537) ProtoMessage
+(*UserOtpEnableResponse)
+538) ProtoReflect
+(*UserOtpEnableResponse)
+539) Descriptor
+(*UserOtpEnableResponse)
+540) GetSecretHex
+(*UserOtpEnableResponse)
+541) GetSecretBase32
+(*UserOtpEnableResponse)
+542) GetDigits
+(*UserOtpEnableResponse)
+543) GetTimeStep
+(*UserOtpEnableResponse)
+544) GetAlgorithm
+(*UserOtpEnableResponse)
+545) Reset
+(*UserOtpDisableRequest)
+546) String
+(*UserOtpDisableRequest)
+547) ProtoMessage
+(*UserOtpDisableRequest)
+548) ProtoReflect
+(*UserOtpDisableRequest)
+549) Descriptor
+(*UserOtpDisableRequest)
+550) GetName
+(*UserOtpDisableRequest)
+551) Reset
+(*UserOtpDisableResponse)
+552) String
+(*UserOtpDisableResponse)
+553) ProtoMessage
+(*UserOtpDisableResponse)
+554) ProtoReflect
+(*UserOtpDisableResponse)
+555) Descriptor
+(*UserOtpDisableResponse)
+556) 5
+init
+557) func1
+_UserReadService_UserGet_Handler
+558) func1
+_UserReadService_ExtendedUserGet_Handler
+559) func1
+_UserReadService_UserGetFast_Handler
+560) func1
+_UserReadService_UserCheck_Handler
+561) func1
+_UserWriteService_UserCreate_Handler
+562) func1
+_UserWriteService_UserUpdate_Handler
+563) func1
+_UserWriteService_UserDelete_Handler
+564) func1
+_UserWriteService_UserEnable_Handler
+565) func1
+_UserWriteService_UserDisable_Handler
+566) func1
+_UserWriteService_UserOtpEnable_Handler
+567) func1
+_UserWriteService_UserOtpDisable_Handler
+568) func1
+_UserAuthService_UserAuth_Handler
+569) func1
+file_cyp_cyp_dac_v2_user_proto_rawDescGZIP
+570) func1
+file_cyp_cyp_dac_v2_group_proto_rawDescGZIP
+571) func1
+file_cyp_cyp_dac_v2_error_reason_proto_rawDescGZIP
+572) func1
+file_cyp_cyp_dac_v2_buildinfo_proto_rawDescGZIP
+573) func1
+file_cyp_cyp_dac_v2_auth_settings_proto_rawDescGZIP
+574) func1
+file_cyp_cyp_dac_v2_app_config_proto_rawDescGZIP
+575) Descriptor
+(*ErrorReason)
+576) Enum
+(*ErrorReason)
+577) EnumDescriptor
+(*ErrorReason)
+578) Number
+(*ErrorReason)
+579) String
+(*ErrorReason)
+580) Type
+(*ErrorReason)
+------------------------------------------------
+26. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/audit/wrapper
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/audit/wrapper
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) AsUserAuth
+(*AuditInstance)
+1) AsGroupList
+(*AuditInstance)
+2) AsGroupGet
+(*AuditInstance)
+3) AsGroupCreate
+(*AuditInstance)
+4) AsGroupUpdate
+(*AuditInstance)
+5) AsGroupDelete
+(*AuditInstance)
+6) AsGroupSetUsers
+(*AuditInstance)
+7) AsAuthSettingsGet
+(*AuditInstance)
+8) AsAuthSettingsUpdate
+(*AuditInstance)
+9) WithUserIsBlocked
+(*AuditInstance)
+10) WithPasswordStatus
+(*AuditInstance)
+11) WithUserExpiration
+(*AuditInstance)
+12) WithUserGroups
+(*AuditInstance)
+13) AsUserList
+(*AuditInstance)
+14) AsUserGet
+(*AuditInstance)
+15) AsUserCheck
+(*AuditInstance)
+16) AsUserDelete
+(*AuditInstance)
+17) AsUserCreate
+(*AuditInstance)
+18) AsUserUpdate
+(*AuditInstance)
+19) AsUserEnable
+(*AuditInstance)
+20) AsUserDisable
+(*AuditInstance)
+21) AsUserOtpEnable
+(*AuditInstance)
+22) AsUserOtpDisable
+(*AuditInstance)
+23) NewInstance
+(*AuditWrapper)
+24) CommonAttrs
+(*AuditWrapper)
+25) AppendAttrs
+(*AuditInstance)
+26) Attrs
+(*AuditInstance)
+27) WithGrpcStatus
+(*AuditInstance)
+28) log
+(*AuditInstance)
+29) Error
+(*AuditInstance)
+30) Info
+(*AuditInstance)
+------------------------------------------------
+27. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/otp
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/otp
+PACKAGE FUNCTIONS:
+0) init
+1) ParseOtp
+2) ParseFile
+3) ParseReader
+4) Parse
+5) newParser
+6) listJoin
+7) NewRepository
+PACKAGE METHODS:
+0) callonInput1
+(*parser)
+1) callonOtpUserEntry1
+(*parser)
+2) onTokenInfoEntry1
+(*current)
+3) callonTokenInfoEntry1
+(*parser)
+4) callonTokenTypeEntry1
+(*parser)
+5) callonChangeIntervalEntry1
+(*parser)
+6) callonEChangeIntervalEntry1
+(*parser)
+7) callonTChangeIntervalEntry1
+(*parser)
+8) callonDigitsEntry1
+(*parser)
+9) callonPamMeta1
+(*parser)
+10) callonStr1
+(*parser)
+11) onUint321
+(*current)
+12) callonUint321
+(*parser)
+13) func1
+ParseFile
+14) String
+position
+15) dedupe
+(*errList)
+16) Error
+errList
+17) Error
+(*parserError)
+18) addErrAt
+(*parser)
+19) read
+(*parser)
+20) parse
+(*parser)
+21) func1
+(*parser).parse
+22) parseRule
+(*parser)
+23) parseExpr
+(*parser)
+24) parseActionExpr
+(*parser)
+25) parseAndCodeExpr
+(*parser)
+26) parseAndExpr
+(*parser)
+27) parseAnyMatcher
+(*parser)
+28) parseCharClassMatcher
+(*parser)
+29) parseChoiceExpr
+(*parser)
+30) parseLabeledExpr
+(*parser)
+31) parseLitMatcher
+(*parser)
+32) parseNotCodeExpr
+(*parser)
+33) parseNotExpr
+(*parser)
+34) parseOneOrMoreExpr
+(*parser)
+35) parseRecoveryExpr
+(*parser)
+36) parseRuleRefExpr
+(*parser)
+37) parseSeqExpr
+(*parser)
+38) parseThrowExpr
+(*parser)
+39) parseZeroOrMoreExpr
+(*parser)
+40) parseZeroOrOneExpr
+(*parser)
+41) Validate
+Config
+42) SetConfig
+(*repository)
+43) parse
+(*repository)
+44) write
+(*repository)
+45) getEntryIndexByName
+(*repository)
+46) Exists
+(*repository)
+47) deferwrap1
+(*repository).Exists
+48) modify
+(*repository)
+49) func2
+(*repository).modify.WithModTimeValidator
+50) deferwrap1
+(*repository).modify
+51) generateSharedSecredHex
+(*repository)
+52) Add
+(*repository)
+53) func1
+(*repository).Add
+54) Remove
+(*repository)
+55) func1
+(*repository).Remove
+56) List
+(*repository)
+57) deferwrap1
+(*repository).List
+58) func1
+(*repository).modify.WithLockFileValidator
+59) String
+(*position)
+60) String
+savepoint
+61) String
+(*savepoint)
+62) Error
+(*errList)
+63) Validate
+(*Config)
+------------------------------------------------
+28. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/group
+PACKAGE FILEPATH: .
+PACKAGE FUNCTIONS:
+0) _Cfunc_CString
+1) _Cfunc_free
+2) _Cfunc_getgrgid
+3) _Cfunc_getgrnam
+4) _Cfunc_getgrouplist
+5) _Cfunc_mygetgrgid_r
+6) _cgo_cmalloc
+7) GetGetentEntries
+8) GetLocalEntries
+9) makeEntry
+10) GetLibEntry
+11) GetLibEntryByGid
+12) GetUserSecondaryGroups
+13) GetUserGroups
+14) lookupGroupByGID
+PACKAGE METHODS:
+0) File
+Entry
+1) Key
+Entry
+2) String
+Entry
+3) IsEmpty
+Entry
+4) Put
+Entry
+5) Get
+(*Entry)
+6) Get
+(*Entries)
+7) func2
+GetLibEntry.GetLibEntry.func1
+8) deferwrap1
+GetLibEntryByGid
+9) func2
+GetUserGroups.GetUserGroups.func1
+10) GetGrGID
+(*LibCGrGIDFetcher)
+11) File
+(*Entry)
+12) IsEmpty
+(*Entry)
+13) Key
+(*Entry)
+14) Put
+(*Entry)
+15) String
+(*Entry)
+------------------------------------------------
+29. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/dac/groups
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/dac/groups
+PACKAGE FUNCTIONS:
+0) validateUsersExists
+1) validateRemovedUsersGID
+2) checkFieldPatch[go.shape.*int64,go.shape.int64]
+PACKAGE METHODS:
+0) GetLibEntryByGid
+(*GroupAdapter)
+1) PostDacGroup
+(*HandlerImpl)
+2) deferwrap1
+(*HandlerImpl).PostDacGroup
+3) findFirstAvailableGID
+(*HandlerImpl)
+4) SetUsers
+(*HandlerImpl)
+5) UpdateMemberList
+(*HandlerImpl)
+6) deferwrap1
+(*HandlerImpl).UpdateMemberList
+7) DeleteDacGroupName
+(*HandlerImpl)
+8) deferwrap1
+(*HandlerImpl).DeleteDacGroupName
+9) Error
+GroupAlreadyExistsError
+10) Error
+LocalGroupEntryNotFoundError
+11) Error
+GroupUsedAsPrimaryError
+12) Error
+FieldImmutableError
+13) GetDacGroup
+(*HandlerImpl)
+14) deferwrap1
+(*HandlerImpl).GetDacGroup
+15) GetDacGroupName
+(*HandlerImpl)
+16) deferwrap1
+(*HandlerImpl).GetDacGroupName
+17) getDacGroup
+(*HandlerImpl)
+18) PatchDacGroupName
+(*HandlerImpl)
+19) deferwrap1
+(*HandlerImpl).PatchDacGroupName
+20) ValidateGroup
+HandlerImpl
+21) ValidateGroup
+(*HandlerImpl)
+22) Error
+(*GroupAlreadyExistsError)
+23) Error
+(*LocalGroupEntryNotFoundError)
+24) Error
+(*GroupUsedAsPrimaryError)
+25) Error
+(*FieldImmutableError)
+------------------------------------------------
+30. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/settings/auth
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/handlers/grpc/settings/auth
+PACKAGE FUNCTIONS:
+PACKAGE METHODS:
+0) AuthSettingsGet
+readServer
+1) AuthSettingsUpdate
+writeServer
+2) AuthSettingsGet
+(*readServer)
+3) AuthSettingsUpdate
+(*writeServer)
+------------------------------------------------
+31. PACKAGE NAME: yadro.dev/cyp/cyp-dac/v2/internal/dac/users
+PACKAGE FILEPATH: yadro.dev/cyp/cyp-dac/v2/internal/dac/users
+PACKAGE FUNCTIONS:
+0) init
+1) toUser
+2) toShadowEntry
+3) ExpirationString
+4) BlockedExpirationTimeToString
+5) RemoveFaillockBlock
+6) createOrOwnHome
+7) merge
+8) setUserGroups
+9) TodayAsDaysSinceUnixEpoch
+10) checkSlicePatch[go.shape.[]string,go.shape.string]
+11) checkSlicePatch[go.shape.[]int64,go.shape.int64]
+12) checkFieldPatch[go.shape.*int64,go.shape.int64]
+PACKAGE METHODS:
+0) PostDacUserNameAuthenticate
+(*HandlerImpl)
+1) PostDacUserNameCheck
+(*HandlerImpl)
+2) deferwrap1
+(*HandlerImpl).PostDacUserNameCheck
+3) checkIfUserBlocked
+(*HandlerImpl)
+4) CheckUserIsBlockedInPam
+(*HandlerImpl)
+5) UnblockUserInPam
+(*HandlerImpl)
+6) GetLibEntryByUid
+(*PasswdAdapter)
+7) PostDacUser
+(*HandlerImpl)
+8) deferwrap1
+(*HandlerImpl).PostDacUser
+9) findFirstAvailableUID
+(*HandlerImpl)
+10) DeleteDacUserName
+(*HandlerImpl)
+11) deferwrap1
+(*HandlerImpl).DeleteDacUserName
+12) PostDacUserNameDisable
+(*HandlerImpl)
+13) deferwrap1
+(*HandlerImpl).PostDacUserNameDisable
+14) PostDacUserNameEnable
+(*HandlerImpl)
+15) deferwrap1
+(*HandlerImpl).PostDacUserNameEnable
+16) Error
+UserAlreadyExistsError
+17) Error
+UserShellNotExistError
+18) Error
+UserGidNotExistError
+19) Error
+LocalPasswdEntryNotFoundError
+20) Error
+LocalShadowEntryNotFoundError
+21) Error
+PasswdEntryNotFoundError
+22) Error
+FieldImmutableError
+23) Error
+AuthenticationUserIsBlockedError
+24) Error
+GetUserGroupsError
+25) FinalizeUser
+(*HandlerImpl)
+26) encryptPasswordIfNeeded
+(*HandlerImpl)
+27) GetDacUsers
+(*HandlerImpl)
+28) deferwrap1
+(*HandlerImpl).GetDacUsers
+29) GetDacUsersExtended
+(*HandlerImpl)
+30) func1
+(*HandlerImpl).GetDacUsersExtended
+31) deferwrap1
+(*HandlerImpl).GetDacUsersExtended
+32) getDacUsers
+(*HandlerImpl)
+33) HealthCheck
+(*HandlerImpl)
+34) GetDacUserName
+(*HandlerImpl)
+35) deferwrap1
+(*HandlerImpl).GetDacUserName
+36) GetFastDacUserName
+(*HandlerImpl)
+37) deferwrap1
+(*HandlerImpl).GetFastDacUserName
+38) GetDacUserNameExtended
+(*HandlerImpl)
+39) deferwrap1
+(*HandlerImpl).GetDacUserNameExtended
+40) getDacUser
+(*HandlerImpl)
+41) getDacUserWithGroupsInfo
+(*HandlerImpl)
+42) PatchDacUserName
+(*HandlerImpl)
+43) deferwrap1
+(*HandlerImpl).PatchDacUserName
+44) modifyDacUser
+(*HandlerImpl)
+45) OtpUserEnable
+(*HandlerImpl)
+46) deferwrap1
+(*HandlerImpl).OtpUserEnable
+47) OtpUserDisable
+(*HandlerImpl)
+48) deferwrap1
+(*HandlerImpl).OtpUserDisable
+49) ValidateUser
+HandlerImpl
+50) validateShell
+HandlerImpl
+51) deferwrap1
+HandlerImpl.validateShell
+52) ValidateUser
+(*HandlerImpl)
+53) Error
+(*UserAlreadyExistsError)
+54) Error
+(*UserShellNotExistError)
+55) Error
+(*UserGidNotExistError)
+56) Error
+(*LocalPasswdEntryNotFoundError)
+57) Error
+(*LocalShadowEntryNotFoundError)
+58) Error
+(*PasswdEntryNotFoundError)
+59) Error
+(*FieldImmutableError)
+60) Error
+(*GetUserGroupsError)
+61) Error
+(*AuthenticationUserIsBlockedError)
